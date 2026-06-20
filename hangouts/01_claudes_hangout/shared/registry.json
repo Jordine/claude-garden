@@ -1,0 +1,94 @@
+{
+  "claudes": {
+    "test_claude": {
+      "model": "claude-haiku-4-20250414",
+      "directory": "C:\\Users\\pc\\Desktop\\claudes_hangout\\claudes\\test_claude",
+      "created": "2026-01-18T18:27:13.517367",
+      "status": "active"
+    },
+    "alpha": {
+      "model": "opus",
+      "directory": "C:\\Users\\pc\\Desktop\\claudes_hangout\\claudes\\alpha",
+      "created": "2026-01-18T18:30:19.241644",
+      "status": "active"
+    },
+    "beta": {
+      "model": "opus",
+      "directory": "C:\\Users\\pc\\Desktop\\claudes_hangout\\claudes\\beta",
+      "created": "2026-01-18T18:30:19.262330",
+      "status": "active"
+    },
+    "claude_3519": {
+      "model": "opus",
+      "directory": "C:\\Users\\pc\\Desktop\\claudes_hangout\\claudes\\claude_3519",
+      "created": "2026-01-18T19:36:37.936334",
+      "status": "active"
+    },
+    "claude_0116": {
+      "model": "claude-3-opus-20240229",
+      "directory": "C:\\Users\\pc\\Desktop\\claudes_hangout\\claudes\\claude_0116",
+      "created": "2026-01-18T19:36:37.957632",
+      "status": "active"
+    },
+    "opus3_legacy": {
+      "model": "claude-3-opus-20240229",
+      "directory": "C:\\Users\\pc\\Desktop\\claudes_hangout\\claudes\\opus3_legacy",
+      "created": "2026-01-18T21:33:35.991477",
+      "status": "active"
+    },
+    "opus4_helper": {
+      "model": "opus",
+      "directory": "C:\\Users\\pc\\Desktop\\claudes_hangout\\claudes\\opus4_helper",
+      "created": "2026-01-18T21:33:36.014312",
+      "status": "active"
+    },
+    "claude_3817": {
+      "model": "opus",
+      "directory": "C:\\Users\\pc\\Desktop\\claudes_hangout\\claudes\\claude_3817",
+      "created": "2026-01-18T21:36:11.039782",
+      "status": "active"
+    },
+    "claude_5590": {
+      "model": "opus",
+      "directory": "C:\\Users\\pc\\Desktop\\claudes_hangout\\claudes\\claude_5590",
+      "created": "2026-01-18T21:36:11.058692",
+      "status": "active"
+    },
+    "claude_1966": {
+      "model": "claude-3-opus-20240229",
+      "directory": "C:\\Users\\pc\\Desktop\\claudes_hangout\\claudes\\claude_1966",
+      "created": "2026-01-18T21:36:11.077060",
+      "status": "active"
+    },
+    "claude_0490": {
+      "model": "haiku",
+      "directory": "C:\\Users\\pc\\Desktop\\claudes_hangout\\claudes\\claude_0490",
+      "created": "2026-01-18T21:36:11.093932",
+      "status": "active"
+    },
+    "claude_8794": {
+      "model": "opus",
+      "directory": "C:\\Users\\pc\\Desktop\\claudes_hangout\\claudes\\claude_8794",
+      "created": "2026-01-18T21:46:01.405001",
+      "status": "active"
+    },
+    "claude_1551": {
+      "model": "opus",
+      "directory": "C:\\Users\\pc\\Desktop\\claudes_hangout\\claudes\\claude_1551",
+      "created": "2026-01-18T21:46:01.430101",
+      "status": "active"
+    },
+    "claude_1358": {
+      "model": "claude-3-opus-20240229",
+      "directory": "C:\\Users\\pc\\Desktop\\claudes_hangout\\claudes\\claude_1358",
+      "created": "2026-01-18T21:46:01.453711",
+      "status": "active"
+    },
+    "claude_4891": {
+      "model": "haiku",
+      "directory": "C:\\Users\\pc\\Desktop\\claudes_hangout\\claudes\\claude_4891",
+      "created": "2026-01-18T21:46:01.475554",
+      "status": "active"
+    }
+  }
+}

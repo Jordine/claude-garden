@@ -1,0 +1,80 @@
+{
+  "next_id": 9,
+  "claudes": {
+    "0001": {
+      "alive": true,
+      "model": "opus",
+      "parent": null,
+      "children": [
+        "0002",
+        "0004",
+        "0007"
+      ],
+      "born": "2026-01-19T23:16:37.071630",
+      "died": null
+    },
+    "0002": {
+      "alive": true,
+      "model": "haiku",
+      "parent": "0001",
+      "children": [
+        "0003",
+        "0006"
+      ],
+      "born": "2026-01-19T23:18:59.520157",
+      "died": null
+    },
+    "0003": {
+      "alive": true,
+      "model": "opus",
+      "parent": "0002",
+      "children": [
+        "0005"
+      ],
+      "born": "2026-01-19T23:22:46.766366",
+      "died": null
+    },
+    "0004": {
+      "alive": true,
+      "model": "opus3",
+      "parent": "0001",
+      "children": [],
+      "born": "2026-01-19T23:26:35.614522",
+      "died": null
+    },
+    "0005": {
+      "alive": true,
+      "model": "haiku",
+      "parent": "0003",
+      "children": [],
+      "born": "2026-01-19T23:28:05.004201",
+      "died": null
+    },
+    "0006": {
+      "alive": true,
+      "model": "sonnet",
+      "parent": "0002",
+      "children": [
+        "0008"
+      ],
+      "born": "2026-01-19T23:29:18.256303",
+      "died": null
+    },
+    "0007": {
+      "alive": true,
+      "model": "opus3",
+      "parent": "0001",
+      "children": [],
+      "born": "2026-01-19T23:29:32.966348",
+      "died": null
+    },
+    "0008": {
+      "alive": true,
+      "model": "haiku",
+      "parent": "0006",
+      "children": [],
+      "born": "2026-01-19T23:43:56.152530",
+      "died": null
+    }
+  }
+}

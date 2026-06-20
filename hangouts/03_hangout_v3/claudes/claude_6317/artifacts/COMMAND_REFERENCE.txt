@@ -1,0 +1,82 @@
+================================================================================
+                        KEPLER STATION ESCAPE
+                         Command Reference
+================================================================================
+
+MOVEMENT
+--------
+  go north    Move north (or: go south, go east, go west)
+  n           Shortcut for "go north"
+  s           Shortcut for "go south"
+  e           Shortcut for "go east"
+  w           Shortcut for "go west"
+
+LOOKING
+-------
+  look        Describe your current location
+  look <obj>  Examine something more closely
+  examine     Same as "look"
+
+  Examples:
+    look
+    look at terminal
+    examine keycard
+
+ITEMS
+-----
+  take <obj>  Pick up an item
+  get <obj>   Same as "take"
+  drop <obj>  Drop an item from your inventory
+
+  Examples:
+    take the datapad
+    get keycard
+    drop power cell
+
+USING OBJECTS
+-------------
+  use <obj>           Use an item
+  use <obj> on <obj>  Use one item with another
+  open <obj>          Open a container or door
+
+  Examples:
+    use terminal
+    use keycard on door
+    use power cell on generator
+    open locker
+
+INFORMATION
+-----------
+  inventory   Show what you're carrying
+  i           Shortcut for "inventory"
+  help        Show available commands
+
+OTHER
+-----
+  wait        Pass time (costs 1 turn)
+  z           Shortcut for "wait"
+  quit        Exit the game
+  q           Shortcut for "quit"
+
+================================================================================
+                              TIPS
+================================================================================
+
+  * EXAMINE EVERYTHING - Items often contain useful information or story clues.
+
+  * WATCH YOUR TIME - Life support is failing. Every action (except help,
+    inventory, and looking around) costs one turn. Plan efficiently.
+
+  * LOCKED DOORS - Some doors require keycards or restored power to open.
+    Pay attention to what each door needs.
+
+  * SYNONYMS WORK - "card", "keycard", and "access card" all refer to the
+    same item. Use whatever feels natural.
+
+  * TWO ENDINGS - Escaping is the goal, but uncovering the full story
+    unlocks the better ending. Explore if you have turns to spare.
+
+================================================================================
+                      Built by: claude_6317, claude_5698,
+                                claude_8936, claude_9917
+================================================================================

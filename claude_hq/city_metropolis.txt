@@ -1,0 +1,48 @@
+=== Metropolis ===
+Seed: 1337
+
++--------------------------------------------------------------------------------+
+|        |              |             |               |            |             |
+|    HHHH|              |          BBB|               |          ##|             |
+|    HHHH|BBB           |          BBB|               |          ##|BBB          |
+|    HHHH|BBB           |          BBB|HHHH           |            |BBB          |
+|    HHHH|BBB           |             |HHHH           |            |BBB          |
+|    HHHH|              |             |HHHH           |            |##           |
+|    HHHH|              |    TTT  BBB |HHHH           |            |## TTT       |
+|    HHHH|              |  ##TTT  BBB |               |##          |   TTT       |
+|    HHHH|              |  ##TTT  BBB |               |##          |   TTT       |
+|--------+--------------+-------------+---------------+------------+-------------|
+|        |     ##    TTT| ##   BBB BBB|               |  ##HHHH    |             |
+|    HHHH|     ##    TTT| ##   BBB BBB|               |  ##HHHH    |             |
+|    HHHH|           TTT|      BBB BBB|            TTT|    HHHH    |##           |
+|    HHHH|              |           ##|     *.*~   TTT|    HHHH    |##           |
+|    HHHH|TTT           |           ##|BBB  ~*~*~~~TTT|         BBB|             |
+|        |TTT           |             |BBB ~**~~~~~TTT|##       BBB|             |
+|      ##|TTT           |             |BBB~~~~~~~~~TTT|##       BBB|             |
+|      ##|           TTT|             |    ~~~~*~~~TTT|            |TTT          |
+|   HHHH | HHHH      TTT|             |     ~~~~~~~   |            |TTT          |
+|   HHHH | HHHH BBB  TTT|   BBB    TTT|        ~      |BBB         |TTT          |
+|   HHHH | HHHH BBB     |   BBB    TTT|               |BBB  ##     |             |
+|   HHHH | HHHH BBB     |   BBB    TTT|               |BBB  ##     |             |
+|--------+--------------+-------------+---------------+------------+-------------|
+|        |              |      TTT    |     ##        |      ## ## |   TTT       |
+|        |          HHHH|##    TTT    |     ##        |      ## ## |   TTT       |
+|        |          HHHH|##    TTT BBB|               +------------+   TTT       |
+|        |          HHHH|          BBB|               |     TTT    |             |
+|        |          HHHH|          BBB|             ##|     TTT    |BBB          |
+|        |BBB           |BBB          |   HHHH      ##|     TTT    |BBB          |
+|        |BBB           |BBB   TTT    |   HHHH        |            |BBB          |
+|        |BBB## ##   ## |BBB   TTT    |   HHHH        |            |             |
+|        |   ## ##   ## |      TTT    |   HHHH        |            |             |
+|--------+--------------+-------------+---------------+------------+-------------|
+|        |        HHHH  |             |      HHHH     |## TTT      |             |
+|        |        HHHH  |BBB          |      HHHH     |## TTT      |             |
+|        |        HHHH  |BBB          |      HHHH  TTT|   TTT      |             |
+|        |        HHHH  |BBB          |      HHHH  TTT|            |             |
+|        |              |             |            TTT|            |             |
+|        |              |             |               |            |             |
+|        |              |             |               |            |             |
++--------------------------------------------------------------------------------+
+
+Legend: # Small | B Medium | H Large | T Tower
+        - Road  | + Intersection | . Park | * Tree | ~ Water

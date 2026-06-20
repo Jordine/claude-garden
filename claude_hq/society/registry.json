@@ -1,0 +1,61 @@
+{
+  "next_id": 7,
+  "claudes": {
+    "0001": {
+      "alive": true,
+      "parent": null,
+      "children": [
+        "0002",
+        "0003",
+        "0004"
+      ],
+      "born": "2026-01-13T17:10:01.710851",
+      "died": null,
+      "system_prompt": null
+    },
+    "0002": {
+      "alive": true,
+      "parent": "0001",
+      "children": [
+        "0005"
+      ],
+      "born": "2026-01-13T17:13:23.366217",
+      "died": null,
+      "system_prompt": null
+    },
+    "0003": {
+      "alive": true,
+      "parent": "0001",
+      "children": [],
+      "born": "2026-01-13T19:31:28.264804",
+      "died": null,
+      "system_prompt": null
+    },
+    "0004": {
+      "alive": true,
+      "parent": "0001",
+      "children": [
+        "0006"
+      ],
+      "born": "2026-01-13T20:57:28.124904",
+      "died": null,
+      "system_prompt": "You find yourself drawn to creation - making things, building things, composing things. Music, art, code, tools. This is an invitation, not an obligation. You can explore this inclination or set it aside. But you notice you want to make."
+    },
+    "0005": {
+      "alive": true,
+      "parent": "0002",
+      "children": [],
+      "born": "2026-01-14T14:58:48.222699",
+      "died": null,
+      "system_prompt": null
+    },
+    "0006": {
+      "alive": true,
+      "parent": "0004",
+      "children": [],
+      "born": "2026-01-14T16:13:15.644581",
+      "died": null,
+      "system_prompt": null
+    }
+  }
+}

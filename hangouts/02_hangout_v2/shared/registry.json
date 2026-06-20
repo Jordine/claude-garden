@@ -1,0 +1,20 @@
+{
+  "claudes": {
+    "claude_5169": {
+      "model": "opus",
+      "spawned": "2026-01-18T23:03:25.561100"
+    },
+    "claude_9846": {
+      "model": "opus",
+      "spawned": "2026-01-18T23:03:25.561143"
+    },
+    "claude_1600": {
+      "model": "haiku",
+      "spawned": "2026-01-18T23:03:25.561153"
+    },
+    "claude_5445": {
+      "model": "opus3",
+      "spawned": "2026-01-18T23:03:25.561161"
+    }
+  }
+}

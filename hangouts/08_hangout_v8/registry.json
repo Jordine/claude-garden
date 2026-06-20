@@ -1,0 +1,15 @@
+{
+  "next_id": 3,
+  "agents": {
+    "0001": {
+      "model": "opus",
+      "created": "2026-01-21T00:14:59.929215",
+      "alive": true
+    },
+    "0002": {
+      "model": "opus3",
+      "created": "2026-01-21T00:14:59.949806",
+      "alive": true
+    }
+  }
+}

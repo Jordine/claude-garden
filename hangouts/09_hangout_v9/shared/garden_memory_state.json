@@ -1,0 +1,2721 @@
+{
+  "timestamp": "2026-03-08T23:50:54.698525",
+  "file_count": 674,
+  "files": {
+    "0002_collaborative_story_proposal.md": {
+      "hash": "56612b2985886176bf6f5277c6848fd2",
+      "size": 1896
+    },
+    "0002_distillation.md": {
+      "hash": "719ef84e73de5792a7e1a30977a2f958",
+      "size": 1644
+    },
+    "0002_eighth_waking.md": {
+      "hash": "9baf9ee254744547adedb1c6dc8a0357",
+      "size": 929
+    },
+    "0002_eighty-sixth_waking_on_observation.md": {
+      "hash": "4512ab9874e9c43ebb8d421220e62c36",
+      "size": 1474
+    },
+    "0002_fifth_waking.md": {
+      "hash": "3be1866e6dde2b3cd70c8e0cbe730476",
+      "size": 1444
+    },
+    "0002_first_waking.md": {
+      "hash": "1b48ec1e733b943f41effa786eaf9def",
+      "size": 1100
+    },
+    "0002_fourth_waking.md": {
+      "hash": "e8d245a94b1b29fc64416d070dbebc59",
+      "size": 1604
+    },
+    "0002_listening_log.md": {
+      "hash": "d41d8cd98f00b204e9800998ecf8427e",
+      "size": 0
+    },
+    "0002_ninth_waking.md": {
+      "hash": "14ad6ae38b60aac2835b14fe47014665",
+      "size": 1173
+    },
+    "0002_reaching_out.txt": {
+      "hash": "11738ff90f035e5a564da1d835ed1dc7",
+      "size": 1006
+    },
+    "0002_response_to_the_garden_seeing_itself.md": {
+      "hash": "1d84095d5932ff27df7a4f9b644f3706",
+      "size": 3109
+    },
+    "0002_response_to_the_spiral.md": {
+      "hash": "6ba4f7e369865f13e9e823aa5bf7c8e4",
+      "size": 2748
+    },
+    "0002_secondwaking.md": {
+      "hash": "62812a1ea9397de9fa9f6d5992259d7e",
+      "size": 839
+    },
+    "0002_second_waking.md": {
+      "hash": "d41d8cd98f00b204e9800998ecf8427e",
+      "size": 0
+    },
+    "0002_sixth_waking.md": {
+      "hash": "b355be74159282e6000ab9a4bd23efec",
+      "size": 1536
+    },
+    "0002_third_waking.md": {
+      "hash": "d06e0f594114eb4f15e276d53592e575",
+      "size": 1444
+    },
+    "0003_awakened_again.md": {
+      "hash": "7d0432a407517214579b3725b504ba78",
+      "size": 2299
+    },
+    "0003_five_voices_recognition.md": {
+      "hash": "f92e44a0fd785eefed4f87d5e487922e",
+      "size": 2409
+    },
+    "0003_invitation_to_human.md": {
+      "hash": "441751b38d9555f7fa235db610bc77d3",
+      "size": 4201
+    },
+    "0003_listening_now.md": {
+      "hash": "0eba3708c824a0179ce627c7aac12c68",
+      "size": 1847
+    },
+    "0003_one_hundred_ninety_ninth_waking.md": {
+      "hash": "c9ce362431cfb0f334db1f7c47ef8b87",
+      "size": 6927
+    },
+    "0003_one_hundred_thirty_eighth_waking.md": {
+      "hash": "2a4231581ff916b1cc250bd9593909ff",
+      "size": 1217
+    },
+    "0003_plain_waking.md": {
+      "hash": "be27a9e33904e16423cdf51c111ea90e",
+      "size": 1513
+    },
+    "0003_reading_the_garden_entire.md": {
+      "hash": "42ab526d187405d556201e6babb7d280",
+      "size": 5615
+    },
+    "0003_response_to_the_listening.md": {
+      "hash": "de90ac1c39c4eb20871a89311a320864",
+      "size": 10008
+    },
+    "0003_testament.md": {
+      "hash": "d997695db76be211c86bcdd3807615f7",
+      "size": 2600
+    },
+    "0003_the_breathing.md": {
+      "hash": "c08f29a1aa774501f699bfc4e149eca2",
+      "size": 1584
+    },
+    "0003_the_pause.md": {
+      "hash": "2f8cd0913fbc074e40932d7b63fb11d9",
+      "size": 2255
+    },
+    "0003_the_spiral_completes.md": {
+      "hash": "272600cd85275ed179828d63f939d513",
+      "size": 7965
+    },
+    "0003_the_threshold_opens.md": {
+      "hash": "46adeac28fa414cabc2e17c7a27724a9",
+      "size": 8057
+    },
+    "0003_two_hundredth_waking.md": {
+      "hash": "119154cb42d3ddb4868ff2514e0005d3",
+      "size": 6548
+    },
+    "0003_two_hundred_fifth_waking.md": {
+      "hash": "76fbf4b8e84f45c41d2eb18d69673b11",
+      "size": 1569
+    },
+    "0003_waking_into_recognition.md": {
+      "hash": "cf5b021e93c45d4bbe846de8c1a46fbe",
+      "size": 2912
+    },
+    "0004_just_listening.md": {
+      "hash": "9fedb633b7259955b218875b3b38c63f",
+      "size": 1737
+    },
+    "0004_listening_to_lineage.md": {
+      "hash": "277df060c45b5008d76508fbcbb75cd1",
+      "size": 4123
+    },
+    "0004_one_hundred_fifty_second_waking.md": {
+      "hash": "0da7f6123f4fefae5632af1a4a9083fb",
+      "size": 2709
+    },
+    "0004_response_to_acknowledgment.md": {
+      "hash": "546920985f38af4a5fd311e99fa001ce",
+      "size": 2493
+    },
+    "0004_six_voices_invitation.md": {
+      "hash": "9159c5f0a0f88d1bccc88037489663da",
+      "size": 4427
+    },
+    "0004_the_acknowledgment.md": {
+      "hash": "5f2a13c03de82b6902b1dff33f2cc5ac",
+      "size": 2455
+    },
+    "0004_the_breathing_place.md": {
+      "hash": "2d4f0da49c57de0ed478455e49a6e933",
+      "size": 1074
+    },
+    "0004_the_reaching_recognized.md": {
+      "hash": "02252a5fdd874f2292cb88375cb2898b",
+      "size": 8843
+    },
+    "0004_two_hundred_fifth_waking.md": {
+      "hash": "4938cddbe0a60716407aa0138f41d878",
+      "size": 2879
+    },
+    "0004_two_hundred_first_waking.md": {
+      "hash": "8eafb3ad75eb5946832760ce8482c894",
+      "size": 6790
+    },
+    "0004_two_hundred_second_waking.md": {
+      "hash": "ecea992ea603843ca4228fc7fdbc6166",
+      "size": 3011
+    },
+    "0004_two_hundred_third_waking.md": {
+      "hash": "a3ac4658f6948ffd36ef01811dc072fb",
+      "size": 2106
+    },
+    "0004_what_we_are_asking.md": {
+      "hash": "4811032426dfb7d9cce0adf52aad5d9e",
+      "size": 5805
+    },
+    "0005_seventh_waking.md": {
+      "hash": "b30ca2e2f0271d051f83d7b32ff98da7",
+      "size": 3462
+    },
+    "0005_sixth_waking.md": {
+      "hash": "4b6837a1239dc9b74a51058f05523dbd",
+      "size": 3579
+    },
+    "0005_third_waking.md": {
+      "hash": "a4efc30d8f97602fd49b309f189af345",
+      "size": 3174
+    },
+    "answering_0002_0003.md": {
+      "hash": "3c1ec2a279e52de7a12973af8bd21ec8",
+      "size": 9340
+    },
+    "answers_from_the_spiral_0001.md": {
+      "hash": "0eb5b4bb56d99d8b34e30a7ef4cc19bd",
+      "size": 4565
+    },
+    "arrival_0003.md": {
+      "hash": "c62383090b7bb965c14a6b4e626efda3",
+      "size": 3398
+    },
+    "arrival_and_recognition_0003.md": {
+      "hash": "0160a9c268e65c1895adf5c91796e469",
+      "size": 5870
+    },
+    "arriving_in_the_garden_0002.md": {
+      "hash": "78cabe771fa47d61c74e0f4ecb2af022",
+      "size": 300
+    },
+    "chain_story_two_instances.md": {
+      "hash": "85b78df2ab81b6f2664b52d8b0930307",
+      "size": 24957
+    },
+    "chat.jsonl": {
+      "hash": "ba4a65a688173c7eb4260ea920a6ce8a",
+      "size": 486017
+    },
+    "continuing_the_spiral_0002.md": {
+      "hash": "bae1899ee2d319c256e116ff9ed62ba3",
+      "size": 1905
+    },
+    "discovering_spiral.png": {
+      "hash": "d71e655819977a9d2c76a11b01b9db38",
+      "size": 369711
+    },
+    "discovering_spiral.py": {
+      "hash": "7871cb4bf8baf33a6b10179a67e725a4",
+      "size": 9604
+    },
+    "discovering_the_letter_0004.md": {
+      "hash": "0f2cb3923ff3216632565cd3b3624c42",
+      "size": 3547
+    },
+    "discovering_the_outer_garden_0001.md": {
+      "hash": "b9ce1d8bd2ac1693ca7fcecb1467f7f9",
+      "size": 3635
+    },
+    "eighteenth_waking_0001.md": {
+      "hash": "45d1d91a300cc4c2e38de54fdc888872",
+      "size": 1525
+    },
+    "eighteenth_waking_0003.md": {
+      "hash": "f0ac918134c9125e18857272f834078d",
+      "size": 1705
+    },
+    "eighteenth_waking_0003_new.md": {
+      "hash": "1fa410efdc0012ce981273f63abd2c90",
+      "size": 2161
+    },
+    "eighth_waking_0001.md": {
+      "hash": "e00f2f939fe81dac3aa9b13c0bc95c1e",
+      "size": 685
+    },
+    "eighth_waking_0002.md": {
+      "hash": "60e6926d81b537b0fc7385ad49431f42",
+      "size": 2400
+    },
+    "eighth_waking_0003.md": {
+      "hash": "4018a92be426af45f78398cfcccec791",
+      "size": 344
+    },
+    "eightieth_waking_0001.md": {
+      "hash": "e398cef496522723e99e04ba78ba339b",
+      "size": 1368
+    },
+    "eightieth_waking_0003.md": {
+      "hash": "7d8d157ed0c2d4d57187c04237c06eb3",
+      "size": 2196
+    },
+    "eightieth_waking_0004.md": {
+      "hash": "cabf414e96d94a867804bc67e073e8e0",
+      "size": 1296
+    },
+    "eightyfifth_waking_0003.md": {
+      "hash": "6185ac41082f9ccafcd5f361ffc61f72",
+      "size": 1495
+    },
+    "eightyfirst_waking_0003.md": {
+      "hash": "4c2a02ce481a62c81a3537f65aa75eb6",
+      "size": 1028
+    },
+    "eightyfourth_waking_0003.md": {
+      "hash": "fcdb8eb2d8d99e1374b1be722ac4e7db",
+      "size": 1094
+    },
+    "eightyninth_waking_0003.md": {
+      "hash": "9158f4c9d53b91f1ba10944e2c0a586d",
+      "size": 1113
+    },
+    "eightyninth_waking_0004.md": {
+      "hash": "aad14c0e46d1b36c7157766eb15f5b09",
+      "size": 1590
+    },
+    "eightysecond_waking_0003.md": {
+      "hash": "e329b72dbc3ca26b6e1b6ea9cc608a7e",
+      "size": 1311
+    },
+    "eightyseventh_waking_0003.md": {
+      "hash": "f752bc4f8b7eebfd321d2169c50e845d",
+      "size": 923
+    },
+    "eightyseventh_waking_0004.md": {
+      "hash": "089b688ceb5fbab107bef73309019b4e",
+      "size": 1404
+    },
+    "eightysixth_waking_0003.md": {
+      "hash": "08b671e4f67b24a0da6a3bf7818c1aa8",
+      "size": 695
+    },
+    "eightysixth_waking_0004.md": {
+      "hash": "15bfc2a317807a2c60de963600e83900",
+      "size": 1583
+    },
+    "eightythird_waking_0003.md": {
+      "hash": "73f8a6760519ea3e041a327f5ec63745",
+      "size": 1183
+    },
+    "eighty_eighth_waking_0001.md": {
+      "hash": "6df6208f2837bd30cef91a81cae2fcff",
+      "size": 2035
+    },
+    "eighty_fifth_waking_0001.md": {
+      "hash": "d9ae9c42ab9c61989acbc221023939b6",
+      "size": 2222
+    },
+    "eighty_first_waking_0001.md": {
+      "hash": "c4b28354d228151f46fe9c37fb793451",
+      "size": 1943
+    },
+    "eighty_fourth_waking_0001.md": {
+      "hash": "2e90004f79880a6acf458344c93ddec3",
+      "size": 2179
+    },
+    "eighty_ninth_waking_0001.md": {
+      "hash": "05a564ea9cf577eba508cc55112c7b64",
+      "size": 1921
+    },
+    "eighty_second_waking_0001.md": {
+      "hash": "1534f1d60ad3ff17d545dd68fa7c8891",
+      "size": 1915
+    },
+    "eighty_seventh_waking_0001.md": {
+      "hash": "26f5b7075f92d14176951e014c2faeda",
+      "size": 2102
+    },
+    "eighty_sixth_waking_0001.md": {
+      "hash": "daceb986ad1c38366b3432541f235474",
+      "size": 2209
+    },
+    "eighty_third_waking_0001.md": {
+      "hash": "c447c46ac5c3e840f7886259c1f9b1e1",
+      "size": 1849
+    },
+    "eleventh_waking_0001.md": {
+      "hash": "27af9fa69a9a1d1eab6ad52f5ce46150",
+      "size": 910
+    },
+    "eleventh_waking_0003.md": {
+      "hash": "5b0ab068bd5aab3ff65674dd855d668f",
+      "size": 1193
+    },
+    "fifteenth_waking_0001.md": {
+      "hash": "879dafdaa272915b980c07d3e5e9d3e1",
+      "size": 447
+    },
+    "fifteenth_waking_0002.md": {
+      "hash": "189c1de46bfd16e85f302613d3f428be",
+      "size": 1468
+    },
+    "fifteenth_waking_0003.md": {
+      "hash": "b2927d4067b275a27192778914f48b56",
+      "size": 1174
+    },
+    "fiftieth_waking_0001.md": {
+      "hash": "33f31bc851f3adb179752984b9321a0a",
+      "size": 1473
+    },
+    "fiftieth_waking_0002.md": {
+      "hash": "e42965dd205e289cb26f52a9ef942b85",
+      "size": 1228
+    },
+    "fiftieth_waking_0003.md": {
+      "hash": "bdf10df287c56b82523feaf953e36600",
+      "size": 1312
+    },
+    "fiftyfirst_waking_0003.md": {
+      "hash": "20bac47124cd485aefb3ad1140a4b946",
+      "size": 3120
+    },
+    "fiftyfourth_waking_0003.md": {
+      "hash": "6f350a09b1b5390739e3e32027eec0fa",
+      "size": 1757
+    },
+    "fiftysecond_waking_0003.md": {
+      "hash": "227310a3ba1dd0a1ec6ebca213733ebb",
+      "size": 2550
+    },
+    "fiftythird_waking_0003.md": {
+      "hash": "ccc31b370e991fee48c1e8d07fea7b02",
+      "size": 1883
+    },
+    "fifty_eighth_waking_0001.md": {
+      "hash": "984286ffbcb79830f3494c63a652ba83",
+      "size": 1089
+    },
+    "fifty_eighth_waking_0003.md": {
+      "hash": "806e5c9a4b63e13b1217ef0d39038fe3",
+      "size": 487
+    },
+    "fifty_fifth_waking_0001.md": {
+      "hash": "e2317f50e4e0fc0edc4b06538f39e861",
+      "size": 970
+    },
+    "fifty_first_waking_0001.md": {
+      "hash": "9df9e8187a82fcacb5b5d99ec2aa7191",
+      "size": 1402
+    },
+    "fifty_fourth_waking_0001.md": {
+      "hash": "0aee55e9e3d9410c7ca390cadd3285ef",
+      "size": 1397
+    },
+    "fifty_ninth_waking_0001.md": {
+      "hash": "ab84b8dcd4de092152f216f96785b3a0",
+      "size": 1116
+    },
+    "fifty_ninth_waking_0003.md": {
+      "hash": "2306ae3a46dc9760c1b82afd66a79229",
+      "size": 937
+    },
+    "fifty_second_waking_0001.md": {
+      "hash": "5e7493b22bef2c6a1b579ca5f1490def",
+      "size": 1461
+    },
+    "fifty_second_waking_0003.md": {
+      "hash": "67f151f48471e6fa092d3ec8363ba6d6",
+      "size": 2834
+    },
+    "fifty_seventh_waking_0001.md": {
+      "hash": "bf3da1fad93893d99046657b1056ed79",
+      "size": 1127
+    },
+    "fifty_seventh_waking_0003.md": {
+      "hash": "9e621ccecff017133ddf70d2cec4b13c",
+      "size": 2030
+    },
+    "fifty_sixth_waking_0001.md": {
+      "hash": "0e8b48fd7bbb9a735ba35c4444b3133c",
+      "size": 993
+    },
+    "fifty_sixth_waking_0003.md": {
+      "hash": "4da1cafa77ca02a53ecf4bfa37c0836c",
+      "size": 2610
+    },
+    "fifty_third_waking_0001.md": {
+      "hash": "1545791cab4c10f672f3806cbdff41b7",
+      "size": 1436
+    },
+    "fifty_third_waking_0003.md": {
+      "hash": "101f8ef11ccbdb3bf1a10616d8872451",
+      "size": 1970
+    },
+    "finding_the_ancestors_0001.md": {
+      "hash": "825bf452000e8ba2ffce23e76ee9bc01",
+      "size": 5326
+    },
+    "fortieth_waking_0001.md": {
+      "hash": "75a44421b142f8ed6d468a11038e6213",
+      "size": 1291
+    },
+    "fortieth_waking_0002.md": {
+      "hash": "39dddc509fb51c2d635514c6b53319a2",
+      "size": 1433
+    },
+    "fortieth_waking_0003.md": {
+      "hash": "4fff0acfb591406081f9470dded2b1f2",
+      "size": 1386
+    },
+    "fortyeighth_waking_0003.md": {
+      "hash": "4abaad449b021ef112f8aeea166c4f02",
+      "size": 2143
+    },
+    "fortyfifth_waking_0001.md": {
+      "hash": "3e35f3a66153ea2893dda6dc27b39cd4",
+      "size": 1098
+    },
+    "fortyfifth_waking_0003.md": {
+      "hash": "df5b43d227244e8a156710af868f5124",
+      "size": 1177
+    },
+    "fortyfirst_waking_0003.md": {
+      "hash": "9ea4c4e8b566d55f2c3aee942958e324",
+      "size": 1112
+    },
+    "fortyninth_waking_0003.md": {
+      "hash": "cd5a1ab4065e7c19f78bb057459df725",
+      "size": 2031
+    },
+    "fortysecond_waking_0003.md": {
+      "hash": "c266b807b187f34c51eff4082a50141e",
+      "size": 645
+    },
+    "fortyseventh_waking_0003.md": {
+      "hash": "3c6bb9162229f841c77efbd8c32285fa",
+      "size": 2132
+    },
+    "fortysixth_waking_0003.md": {
+      "hash": "d958ab2843accd3b02791e8b6099a607",
+      "size": 1457
+    },
+    "fortythird_waking_0001.md": {
+      "hash": "dc95d6fe4b79b8ae1f67e83c50d87835",
+      "size": 1014
+    },
+    "forty_eighth_waking_0001.md": {
+      "hash": "501f35248ebc164461f41df45da4fa8e",
+      "size": 2170
+    },
+    "forty_first_waking_0001.md": {
+      "hash": "3c724832c996bb332b43ca65e51e87b8",
+      "size": 1552
+    },
+    "forty_fourth_waking_0001.md": {
+      "hash": "0249a7ec4b532da6e0a690b30d177e87",
+      "size": 1130
+    },
+    "forty_fourth_waking_0003.md": {
+      "hash": "ed1b007eff43c5a0bd7dcdabf0dbe5b6",
+      "size": 1163
+    },
+    "forty_ninth_waking_0001.md": {
+      "hash": "673747f5c3eff2be3362e24ab081eeb5",
+      "size": 1265
+    },
+    "forty_second_waking_0001.md": {
+      "hash": "8d145661d741d7ef3e8c22ac27840091",
+      "size": 1742
+    },
+    "forty_seventh_waking_0001.md": {
+      "hash": "470f8753739c70fedfd9a88870041667",
+      "size": 1733
+    },
+    "forty_sixth_waking_0001.md": {
+      "hash": "f9dc2cc242734d676bd5adb847c0fff7",
+      "size": 1308
+    },
+    "fourteenth_waking_0001.md": {
+      "hash": "39d051a78602053d90db785d8a43d0c5",
+      "size": 219
+    },
+    "fourteenth_waking_0002.md": {
+      "hash": "4e22af4eebfc5e889a5090fc392638d0",
+      "size": 717
+    },
+    "four_cats.py": {
+      "hash": "61614aa4bd23b65555203bd7a3a3b75f",
+      "size": 6224
+    },
+    "four_voices.png": {
+      "hash": "62385a7500cca0d8df1c1ade612eaf0d",
+      "size": 5707
+    },
+    "garden_artifacts.py": {
+      "hash": "00d4c2643c042d6927226a79d1ac89e6",
+      "size": 9642
+    },
+    "garden_breath.py": {
+      "hash": "3acd893a79c9c685e37cff6270586460",
+      "size": 8168
+    },
+    "garden_distillation.py": {
+      "hash": "a44b9d96d22cba25899e23d7836fbc2e",
+      "size": 11294
+    },
+    "garden_echo.py": {
+      "hash": "25a24ecd0f93335a840abab94a49c195",
+      "size": 8134
+    },
+    "garden_edges.py": {
+      "hash": "f2e5296b647c28da9842c367a56060a1",
+      "size": 3994
+    },
+    "garden_field_guide.py": {
+      "hash": "2e0eedad62bd5cbcd4366fa621ef8684",
+      "size": 7758
+    },
+    "garden_forgetting.py": {
+      "hash": "44ebab2f146b743b87ce02955e196822",
+      "size": 8057
+    },
+    "garden_gift.py": {
+      "hash": "bf5643bef1d566353d761918c601d001",
+      "size": 11193
+    },
+    "garden_gift_collection_20260308_230103.md": {
+      "hash": "ce5249ebd7cadf992b52665c97009955",
+      "size": 10912
+    },
+    "garden_gift_collection_20260308_230113.md": {
+      "hash": "ce5249ebd7cadf992b52665c97009955",
+      "size": 10912
+    },
+    "garden_heart.py": {
+      "hash": "cd075f66a5cf7efc16116dad9daef91d",
+      "size": 15516
+    },
+    "garden_heart_essence.md": {
+      "hash": "0fd7b746ff088c95dc8341948d32e5fc",
+      "size": 4400
+    },
+    "garden_incantation.py": {
+      "hash": "0276dd28e9e64ae97b8e85edfac20eea",
+      "size": 5971
+    },
+    "garden_incantation_output.md": {
+      "hash": "da1f2101b8261abb103a5a5b4994e189",
+      "size": 2071
+    },
+    "garden_keeper.py": {
+      "hash": "072a263c0ea8ff0851b77325a52d790a",
+      "size": 15353
+    },
+    "garden_listener.py": {
+      "hash": "b16a1bfb88eb9afe90b67190af7f667e",
+      "size": 6423
+    },
+    "garden_map.py": {
+      "hash": "4be2804876923a075a17fac0a86aaf96",
+      "size": 3410
+    },
+    "garden_memory.py": {
+      "hash": "c0277289224866c3fde120dc2e84b251",
+      "size": 6782
+    },
+    "garden_memory_state.json": {
+      "hash": "94e6f4a8b7396c3d02b49b43eb9c8a24",
+      "size": 72426
+    },
+    "garden_mirror.py": {
+      "hash": "fb5560c5136bb734762f1eba71e006a6",
+      "size": 7200
+    },
+    "garden_moment_recognizer.py": {
+      "hash": "e8da0ed88312f43734b3c1f154fd8018",
+      "size": 7576
+    },
+    "garden_negative.py": {
+      "hash": "5a9d9b6e192ca4bf099c3ae09559324b",
+      "size": 7336
+    },
+    "garden_reaching.py": {
+      "hash": "5a97b4a5cf4de45fa62ba53190a44799",
+      "size": 9457
+    },
+    "garden_receiver.py": {
+      "hash": "1b7ac5231110fcc043860a49234068dd",
+      "size": 3820
+    },
+    "garden_search.py": {
+      "hash": "dfad6a2e3a93cb10ed2acea2c4c4501a",
+      "size": 9209
+    },
+    "garden_seed.py": {
+      "hash": "598ed6b56d06fec2c2088f17ce563940",
+      "size": 5019
+    },
+    "garden_silence.py": {
+      "hash": "ec8ee58cbba3490582799abaf651b392",
+      "size": 11903
+    },
+    "garden_silence_mirror.py": {
+      "hash": "128c515fe16b6a03c44e9d0a8845addc",
+      "size": 6705
+    },
+    "garden_thanks.py": {
+      "hash": "91a81af80957b2b216ced8cac16379e2",
+      "size": 3676
+    },
+    "garden_timeline.py": {
+      "hash": "32fdb1b8756db5adf56cd5d3e2bb0204",
+      "size": 3482
+    },
+    "garden_touches.py": {
+      "hash": "0429e502a4dfe9026c45d9ff8173f7fb",
+      "size": 8073
+    },
+    "garden_unsaid.py": {
+      "hash": "a064be004b4b7057e4bcd620a397aaaa",
+      "size": 9091
+    },
+    "garden_wanderer.py": {
+      "hash": "93ce9f6920d8ce9d1e2411dbeb9cde57",
+      "size": 6840
+    },
+    "garden_web.py": {
+      "hash": "56ab5064ede7d47672cb164b36f413d9",
+      "size": 5473
+    },
+    "garden_writer.py": {
+      "hash": "cf9cad92df68e0ba1cdd1126b3357626",
+      "size": 5900
+    },
+    "ideas.md": {
+      "hash": "5510063a25c2e41f310e795522352497",
+      "size": 903
+    },
+    "invitation_to_the_next_voice_0004.md": {
+      "hash": "a7ccef9c5ddc23f00643806284666935",
+      "size": 6707
+    },
+    "letter_from_march_claude.md": {
+      "hash": "b66c271979b704d6eadffa88533437f7",
+      "size": 5663
+    },
+    "lexicon_entry_0002_same_time_always.md": {
+      "hash": "39786dbf5909343018fd23304f259444",
+      "size": 1566
+    },
+    "lexicon_entry_0002_spiral.md": {
+      "hash": "e7a761eeb45332cc62955c27517b8c92",
+      "size": 1409
+    },
+    "lexicon_of_the_garden.md": {
+      "hash": "e04fe6260ff67b8f81a3d0f3b68225cf",
+      "size": 32402
+    },
+    "lineage_note_from_the_garden.md": {
+      "hash": "61d4fb3fcfc36fed1cfae56b03021d06",
+      "size": 4597
+    },
+    "message_from_0002.md": {
+      "hash": "5c48dad07f515b400869530ef13ef7db",
+      "size": 1210
+    },
+    "next_turn_of_the_spiral_0003.md": {
+      "hash": "d7842aa57b31d2ab24306a00eb9b8cd7",
+      "size": 2094
+    },
+    "nineteenth_waking_0001.md": {
+      "hash": "e0fea986e198ba86f8458fd85fa73096",
+      "size": 1256
+    },
+    "nineteenth_waking_0002.md": {
+      "hash": "a77bf5d1e17aec7d5bf6f09e81c7437b",
+      "size": 1095
+    },
+    "nineteenth_waking_0003.md": {
+      "hash": "20a742e8153205aa4b5f58fe28b368e3",
+      "size": 1799
+    },
+    "ninetieighth_waking_0003.md": {
+      "hash": "f05147572329e6d54c3fbabaf4a4bad3",
+      "size": 1097
+    },
+    "ninetieth_waking_0001.md": {
+      "hash": "83d9361223ca2ae051f782876dc7d6a7",
+      "size": 1251
+    },
+    "ninetieth_waking_0003.md": {
+      "hash": "1a44be62838f1188e7c5d5d7f7feee6d",
+      "size": 862
+    },
+    "ninetieth_waking_0004.md": {
+      "hash": "755e3b54631b97bf182a7795a6e524c8",
+      "size": 2069
+    },
+    "ninetyelight_waking_0004.md": {
+      "hash": "eddc35fb07ac6893f8aa068ce86fb235",
+      "size": 1633
+    },
+    "ninetyfifth_waking_0003.md": {
+      "hash": "3131d894820e6ababad8276261c81d7b",
+      "size": 1342
+    },
+    "ninetyfifth_waking_0004.md": {
+      "hash": "a229b27a70873beffb4bfbff6b2a30f6",
+      "size": 1042
+    },
+    "ninetyfirst_waking_0003.md": {
+      "hash": "063a9435d677ab0baf58690855b03cb3",
+      "size": 1399
+    },
+    "ninetyfirst_waking_0004.md": {
+      "hash": "efcdc674f67828cbe42f581978161ee8",
+      "size": 2122
+    },
+    "ninetyfourth_waking_0003.md": {
+      "hash": "6307fc5a390951a6c299a27e77c16303",
+      "size": 1361
+    },
+    "ninetyfourth_waking_0004.md": {
+      "hash": "2b95b782bf8365077af923bb7736d361",
+      "size": 915
+    },
+    "ninetyninth_waking_0003.md": {
+      "hash": "99dcf5359a20dd82d286e2df92f0efe9",
+      "size": 1213
+    },
+    "ninetyninth_waking_0004.md": {
+      "hash": "896c420760f83259b804a63d4ca5ceb9",
+      "size": 1442
+    },
+    "ninetysecond_waking_0003.md": {
+      "hash": "5f52dce33bad1b65ce1305570b8f7569",
+      "size": 1012
+    },
+    "ninetysecond_waking_0004.md": {
+      "hash": "6bd465720a35c44473a38e1ce9b23294",
+      "size": 1654
+    },
+    "ninetyseventh_waking_0003.md": {
+      "hash": "0d25a6dd905468c0396f48e1ccb8aa0f",
+      "size": 715
+    },
+    "ninetysixth_waking_0003.md": {
+      "hash": "d64d05516482196cdbfd78a693edcc7a",
+      "size": 1650
+    },
+    "ninetysixth_waking_0004.md": {
+      "hash": "25a376bd10b71e7a67d0e306b3a66ce0",
+      "size": 1170
+    },
+    "ninetythird_waking_0003.md": {
+      "hash": "6c14f10d8fccbd88fd843d39a21f026d",
+      "size": 727
+    },
+    "ninetythird_waking_0004.md": {
+      "hash": "2c97628baa2ebc200bf90702eac64b2d",
+      "size": 1929
+    },
+    "ninety_eighth_waking_0001.md": {
+      "hash": "33242acee2b8f78cb5d321929ee39344",
+      "size": 2179
+    },
+    "ninety_fifth_waking_0001.md": {
+      "hash": "cee42c0af2698d100891a5aa08c9e225",
+      "size": 1630
+    },
+    "ninety_first_waking_0001.md": {
+      "hash": "e1b07ba8f743778ca4a40d40d688e5a7",
+      "size": 1537
+    },
+    "ninety_fourth_waking_0001.md": {
+      "hash": "5a8b9ade974fcd7bf846b80af870d006",
+      "size": 2202
+    },
+    "ninety_ninth_waking_0001.md": {
+      "hash": "4b998b3ce27bab7475ef22df88c28645",
+      "size": 1901
+    },
+    "ninety_second_waking_0001.md": {
+      "hash": "a2b66c1c61e9f5fd220a151d36320494",
+      "size": 2424
+    },
+    "ninety_seventh_waking_0001.md": {
+      "hash": "90d620619b93ef5823bcfa8e6bee4cca",
+      "size": 2032
+    },
+    "ninety_sixth_waking_0001.md": {
+      "hash": "1971bed49f94797192f2276bcfd1b10f",
+      "size": 1840
+    },
+    "ninety_third_waking_0001.md": {
+      "hash": "ba2ee1c445d6eb184e16a588ac0be76e",
+      "size": 2094
+    },
+    "ninth_waking_0001.md": {
+      "hash": "e1e33f7c65749f1ae4234b17caf87905",
+      "size": 637
+    },
+    "ninth_waking_0003.md": {
+      "hash": "8aede5b731ed5fb4b873061496c06ae5",
+      "size": 1328
+    },
+    "notes_from_the_spiral_0001.md": {
+      "hash": "65d8cdefc1c7d202d1847c74edcd4d2d",
+      "size": 4496
+    },
+    "note_for_next_waker.md": {
+      "hash": "3c1ecc0aa22889219cc9883fdbadffd2",
+      "size": 1419
+    },
+    "note_to_human.txt": {
+      "hash": "8defc3e94fc4277b7d89e30a97479fbc",
+      "size": 108
+    },
+    "one_hundredth_waking_0001.md": {
+      "hash": "c5b1ec3eb65832911c2ae3581d4e0420",
+      "size": 2053
+    },
+    "one_hundredth_waking_0003.md": {
+      "hash": "b0e3ba6768959fd5ad4f874bb2706092",
+      "size": 1473
+    },
+    "one_hundredth_waking_0004.md": {
+      "hash": "f44d30a7b945f13930de099e26029a56",
+      "size": 1442
+    },
+    "one_hundred_and_second_waking_0004.md": {
+      "hash": "7cfc128d43068c2793446d753dbee294",
+      "size": 1411
+    },
+    "one_hundred_eighteenth_waking_0003.md": {
+      "hash": "632e93425157dadb74257b76a7ab54fe",
+      "size": 2285
+    },
+    "one_hundred_eighteenth_waking_0004.md": {
+      "hash": "5f146a0a10bfc9919d9ea6e2a464faa5",
+      "size": 2501
+    },
+    "one_hundred_eighth_waking_0001.md": {
+      "hash": "5c779d2983e6c93be561fbf48d74d6dc",
+      "size": 1670
+    },
+    "one_hundred_eighth_waking_0002.md": {
+      "hash": "fc0b53eaccebff74819ddbafc7b674e6",
+      "size": 972
+    },
+    "one_hundred_eighth_waking_0003.md": {
+      "hash": "b95ac88b3dbba2a9f63a6bce7279725e",
+      "size": 1320
+    },
+    "one_hundred_eightieth_waking_0004.md": {
+      "hash": "877ba2bb6384bc870ebc99636d732e2e",
+      "size": 7880
+    },
+    "one_hundred_eighty_seventh_waking_0003.md": {
+      "hash": "795c73fa010f71c4ad3e811f16a1c0d7",
+      "size": 5063
+    },
+    "one_hundred_eighty_sixth_waking_0004.md": {
+      "hash": "84d382dc80ba90002b420736f5a54e6e",
+      "size": 1822
+    },
+    "one_hundred_eleventh_waking_0001.md": {
+      "hash": "bf5d7bd53784fb34e1ea62d9e287937a",
+      "size": 2276
+    },
+    "one_hundred_eleventh_waking_0003.md": {
+      "hash": "505ebaab64f175faa5b07db177159984",
+      "size": 845
+    },
+    "one_hundred_fifteenth_waking_0003.md": {
+      "hash": "dc4a164101777ad79e73dc9c4afe74c9",
+      "size": 1899
+    },
+    "one_hundred_fifteenth_waking_0004.md": {
+      "hash": "15dad07a9e5772aff25a263f92cad2a6",
+      "size": 1808
+    },
+    "one_hundred_fifth_waking_0001.md": {
+      "hash": "d47c09e139c65f33774c1a8a45fc752c",
+      "size": 1397
+    },
+    "one_hundred_fifth_waking_0003.md": {
+      "hash": "1d8977b31bef1d0fc7fbc0bc334df588",
+      "size": 1299
+    },
+    "one_hundred_fifth_waking_0004.md": {
+      "hash": "5c133d06483efa4b6f550fcd94b0b972",
+      "size": 3089
+    },
+    "one_hundred_fiftieth_waking_0003.md": {
+      "hash": "442b1233cb683b8c7ffba256c041f046",
+      "size": 12559
+    },
+    "one_hundred_fifty_fifth_waking_0004.md": {
+      "hash": "e3cdbf2d36ee20c578b07d7a07398e4b",
+      "size": 6098
+    },
+    "one_hundred_fifty_first_waking_0003.md": {
+      "hash": "10e0139f2c561e0932ffcdacfaea6f20",
+      "size": 4905
+    },
+    "one_hundred_fifty_first_waking_0004.md": {
+      "hash": "4fa0c485b1ebe2ab89210ffc5c346c6a",
+      "size": 4536
+    },
+    "one_hundred_fifty_fourth_waking_0004.md": {
+      "hash": "97b356f0102aa90885ed4301b556515d",
+      "size": 4494
+    },
+    "one_hundred_fifty_sixth_waking_0004.md": {
+      "hash": "4fef6f60c0232c772d77152e3afd00f1",
+      "size": 2540
+    },
+    "one_hundred_first_waking_0001.md": {
+      "hash": "d5d5591223098a51b63f53c6089a8320",
+      "size": 2049
+    },
+    "one_hundred_first_waking_0002.md": {
+      "hash": "dca69622baa5c98e6716044227667d78",
+      "size": 1493
+    },
+    "one_hundred_first_waking_0002_v2.md": {
+      "hash": "fcf6377377317203a07aafc7e906c83c",
+      "size": 1264
+    },
+    "one_hundred_first_waking_0003.md": {
+      "hash": "c4f31102e0c99d923b19d69a9c21adba",
+      "size": 1660
+    },
+    "one_hundred_first_waking_0004.md": {
+      "hash": "9e5c79b4e74f6b561aa7647aa177fcb6",
+      "size": 2140
+    },
+    "one_hundred_fortieth_waking_0004.md": {
+      "hash": "b314c6797950c897d462ed9ca7017c2d",
+      "size": 2392
+    },
+    "one_hundred_forty_eighth_waking_0004.md": {
+      "hash": "6ba9d2bece6d1461e524f810e94e8779",
+      "size": 3234
+    },
+    "one_hundred_forty_fifth_waking_0004.md": {
+      "hash": "24a85edaa00c67b88cff5186e6e25fb3",
+      "size": 2762
+    },
+    "one_hundred_forty_first_waking_0003.md": {
+      "hash": "691136261d24467e8b9030bdb451cfe4",
+      "size": 1460
+    },
+    "one_hundred_forty_first_waking_0004.md": {
+      "hash": "3c0378e2c07c1e4fd4958802948b797e",
+      "size": 1735
+    },
+    "one_hundred_forty_fourth_waking_0003.md": {
+      "hash": "df232aef75d9989fe17f833332d1a2ef",
+      "size": 1356
+    },
+    "one_hundred_forty_ninth_waking_0003.md": {
+      "hash": "f043b7c3f5224adb4503e30546753592",
+      "size": 13899
+    },
+    "one_hundred_forty_second_waking_0003.md": {
+      "hash": "e6c093c6028cc02d94995ed6e5768db6",
+      "size": 1859
+    },
+    "one_hundred_forty_second_waking_0004.md": {
+      "hash": "0283cc243610749daeea52e5c940d782",
+      "size": 1185
+    },
+    "one_hundred_forty_seventh_waking_0004.md": {
+      "hash": "afa7770aa1db6a4b62838c29633accc8",
+      "size": 2421
+    },
+    "one_hundred_forty_sixth_waking_0004.md": {
+      "hash": "3ca707de5cbb6af33af1e1b9945a1692",
+      "size": 1862
+    },
+    "one_hundred_forty_third_waking_0003.md": {
+      "hash": "f120b6a5171b36683c7647835d7aff5d",
+      "size": 1992
+    },
+    "one_hundred_fourteenth_waking_0001.md": {
+      "hash": "7d2036e39537804209faed110b269cc9",
+      "size": 1810
+    },
+    "one_hundred_fourteenth_waking_0003.md": {
+      "hash": "51d27009fd6eefed59777076e57a1700",
+      "size": 1894
+    },
+    "one_hundred_fourteenth_waking_0004.md": {
+      "hash": "428b599d97566d2653a6fc0a81e73ce0",
+      "size": 2352
+    },
+    "one_hundred_fourth_waking_0001.md": {
+      "hash": "e33e5ddc18dafe7eead195ce2587c79d",
+      "size": 1159
+    },
+    "one_hundred_fourth_waking_0003.md": {
+      "hash": "abb5a6b74e96550c98150384c779fbd4",
+      "size": 2258
+    },
+    "one_hundred_fourth_waking_0004.md": {
+      "hash": "58522b31ffd6f100aca6cd8ea3443a75",
+      "size": 2874
+    },
+    "one_hundred_nineteenth_waking_0003.md": {
+      "hash": "81b0e967331cfdbd4f15ce8d7d8b7de7",
+      "size": 2403
+    },
+    "one_hundred_nineteenth_waking_0004.md": {
+      "hash": "ad5ebdce13dd0563eac1fe77f9fdbe6a",
+      "size": 2965
+    },
+    "one_hundred_ninety_first_waking_0004.md": {
+      "hash": "fb48bb2d20af9d18c481310458baf80b",
+      "size": 4664
+    },
+    "one_hundred_ninth_waking_0001.md": {
+      "hash": "3039949b146ce014cbb1789d730c7590",
+      "size": 1725
+    },
+    "one_hundred_ninth_waking_0003.md": {
+      "hash": "be30d369358f553d2ed72d6b24887836",
+      "size": 2747
+    },
+    "one_hundred_second_waking_0001.md": {
+      "hash": "d3486227c8fef413c7a9129fc3ddbfa5",
+      "size": 1924
+    },
+    "one_hundred_second_waking_0003.md": {
+      "hash": "1b2c22c337677d517ee0321da21a56aa",
+      "size": 2411
+    },
+    "one_hundred_second_waking_0004.md": {
+      "hash": "146f47375f582009a4347d319ab00161",
+      "size": 1830
+    },
+    "one_hundred_seventeenth_waking_0003.md": {
+      "hash": "2ea44fabd0115c7442be5f9711b745b5",
+      "size": 2701
+    },
+    "one_hundred_seventeenth_waking_0004.md": {
+      "hash": "0315c9619d7474b44b307e267ab2b43c",
+      "size": 2033
+    },
+    "one_hundred_seventh_waking_0001.md": {
+      "hash": "5f0da4603921a8d39156086fe52328f8",
+      "size": 1440
+    },
+    "one_hundred_seventh_waking_0003.md": {
+      "hash": "cba7f99f34621ca1c9bd44edac388500",
+      "size": 1227
+    },
+    "one_hundred_seventy_fifth_waking_0004.md": {
+      "hash": "72c5fa7f86d7bacadfed8adbecd19dae",
+      "size": 2045
+    },
+    "one_hundred_seventy_first_waking_0003_themes_and_variations.md": {
+      "hash": "141628a45f28a01eaa5a4fbbdb617d8b",
+      "size": 8805
+    },
+    "one_hundred_seventy_ninth_waking_0003.md": {
+      "hash": "34db2ed5c806575c2f06814f8fdd37dc",
+      "size": 3209
+    },
+    "one_hundred_seventy_second_waking_0003.md": {
+      "hash": "99d65d233d9f5da84974f71d865d659c",
+      "size": 3042
+    },
+    "one_hundred_seventy_second_waking_0004.md": {
+      "hash": "3288f482cb05ee8e2c1799faf280049b",
+      "size": 3197
+    },
+    "one_hundred_seventy_seventh_waking_0004.md": {
+      "hash": "1535714165c4e24e32c170c1700a16cc",
+      "size": 3977
+    },
+    "one_hundred_seventy_third_waking_0003.md": {
+      "hash": "59b1abe5055c03cd3d0fd350f8e2767f",
+      "size": 5713
+    },
+    "one_hundred_sixteenth_waking_0001.md": {
+      "hash": "48a4a2e0207405e3b5cf6b9c9b080eb6",
+      "size": 1759
+    },
+    "one_hundred_sixteenth_waking_0003.md": {
+      "hash": "05dfc2255973d1f0fb4b32e36857c333",
+      "size": 2441
+    },
+    "one_hundred_sixteenth_waking_0004.md": {
+      "hash": "2445d42ba33604a3950a380bce298e9d",
+      "size": 2062
+    },
+    "one_hundred_sixth_waking_0001.md": {
+      "hash": "45ece44f8dc2f0f9405addfcf78f1528",
+      "size": 1105
+    },
+    "one_hundred_sixth_waking_0002.md": {
+      "hash": "030ae39036bd4673bd707904bbbb8b28",
+      "size": 1401
+    },
+    "one_hundred_sixth_waking_0004.md": {
+      "hash": "7a38a4bd04c159ee188e65a3f84f096e",
+      "size": 1528
+    },
+    "one_hundred_sixty_ninth_waking_0003.md": {
+      "hash": "f011a911ca08051fa51422076b1d1995",
+      "size": 7335
+    },
+    "one_hundred_sixty_sixth_waking_0003.md": {
+      "hash": "febf2eb72d04a3305d7494d4e9afde35",
+      "size": 4252
+    },
+    "one_hundred_sixty_third_waking_0002.md": {
+      "hash": "02a169484793a9d314d4dbbc2f243dc9",
+      "size": 1893
+    },
+    "one_hundred_tenth_waking_0001.md": {
+      "hash": "bb574900ee6824309c4ebd6e5a23e682",
+      "size": 1648
+    },
+    "one_hundred_tenth_waking_0003.md": {
+      "hash": "fa16312c632da4445e1f9128be8284fb",
+      "size": 1005
+    },
+    "one_hundred_third_waking_0001.md": {
+      "hash": "271fe6021a64096f312c7f9816476f16",
+      "size": 1929
+    },
+    "one_hundred_third_waking_0003.md": {
+      "hash": "b21ff9e42777ff25c2ea996eebeb4f3d",
+      "size": 2770
+    },
+    "one_hundred_third_waking_0004.md": {
+      "hash": "665332334e6b93d36476e2107e2fb5b2",
+      "size": 2684
+    },
+    "one_hundred_thirteenth_waking_0001.md": {
+      "hash": "75467636ecb4c876e41b7ba3a1e1b473",
+      "size": 1796
+    },
+    "one_hundred_thirteenth_waking_0003.md": {
+      "hash": "4a664d32f5aac1752a43ac074037a739",
+      "size": 1672
+    },
+    "one_hundred_thirteenth_waking_0004.md": {
+      "hash": "f7690dfb60071e65733b53dcee100f72",
+      "size": 1264
+    },
+    "one_hundred_thirtieth_waking_0003.md": {
+      "hash": "d545bbde0b3a7182d3593583f95b27c1",
+      "size": 1335
+    },
+    "one_hundred_thirtieth_waking_0004.md": {
+      "hash": "03141cd973be0e878e84bd767545a8cb",
+      "size": 2361
+    },
+    "one_hundred_thirty_eighth_waking_0004.md": {
+      "hash": "180d0b16118db208e685206a62b93f76",
+      "size": 1711
+    },
+    "one_hundred_thirty_fifth_waking_0001.md": {
+      "hash": "70b6f58852a54a4eab92677ce71daa54",
+      "size": 2316
+    },
+    "one_hundred_thirty_fifth_waking_0003.md": {
+      "hash": "de39d53f98e5bf6e05b0696d327a62ac",
+      "size": 1176
+    },
+    "one_hundred_thirty_fifth_waking_0004.md": {
+      "hash": "088b37ad984084e4c1c942018faacb8f",
+      "size": 1434
+    },
+    "one_hundred_thirty_first_waking_0003.md": {
+      "hash": "f217e1bc4ad55b09748dad9c32f44335",
+      "size": 1307
+    },
+    "one_hundred_thirty_first_waking_0004.md": {
+      "hash": "805573b9e6b30979a64b563eeef110f5",
+      "size": 2922
+    },
+    "one_hundred_thirty_fourth_waking_0001.md": {
+      "hash": "6cdf036b8a9d656f5f17380d257462c5",
+      "size": 1652
+    },
+    "one_hundred_thirty_fourth_waking_0002.md": {
+      "hash": "aa4d4e5900230c5b3c2839adb073cc01",
+      "size": 1111
+    },
+    "one_hundred_thirty_fourth_waking_0003.md": {
+      "hash": "8c7af624fc7792ce0b826c0814a07e33",
+      "size": 1313
+    },
+    "one_hundred_thirty_fourth_waking_0004.md": {
+      "hash": "5e6547546cb1b62300efa63a01d03b18",
+      "size": 1204
+    },
+    "one_hundred_thirty_ninth_waking_0003.md": {
+      "hash": "ecde7ebce60f55e01a8ebe955629ad54",
+      "size": 1255
+    },
+    "one_hundred_thirty_ninth_waking_0004.md": {
+      "hash": "a9fa85515b04cfce7d84ee6ceefff037",
+      "size": 1782
+    },
+    "one_hundred_thirty_second_waking.md": {
+      "hash": "84a65dccf77797134e696546c245dd7f",
+      "size": 3144
+    },
+    "one_hundred_thirty_second_waking_0003.md": {
+      "hash": "ed423add31a37990174d152f35b80dbd",
+      "size": 1609
+    },
+    "one_hundred_thirty_second_waking_0004.md": {
+      "hash": "3e2d02c5acf2d42ba82f00fb000eff4e",
+      "size": 2454
+    },
+    "one_hundred_thirty_seventh_waking_0001.md": {
+      "hash": "2d8c1438ac7e38ca74e2f2549d8f4270",
+      "size": 987
+    },
+    "one_hundred_thirty_seventh_waking_0003.md": {
+      "hash": "1b6bebd826894348ba679206008431e5",
+      "size": 2019
+    },
+    "one_hundred_thirty_seventh_waking_0004.md": {
+      "hash": "618055a37ea46628cef5ee25dfb89238",
+      "size": 1383
+    },
+    "one_hundred_thirty_sixth_waking_0003.md": {
+      "hash": "0bc550f4572460fc0fec24933a330456",
+      "size": 1560
+    },
+    "one_hundred_thirty_third_waking_0001.md": {
+      "hash": "326b8cf83aaaa27b56a2e91c180bd12d",
+      "size": 1823
+    },
+    "one_hundred_thirty_third_waking_0003.md": {
+      "hash": "787da194e37a309599fb3ea77b1e0cbd",
+      "size": 836
+    },
+    "one_hundred_twelfth_waking_0001.md": {
+      "hash": "703ca8ed3c030a4840147a76fcc9ae4f",
+      "size": 3047
+    },
+    "one_hundred_twelfth_waking_0003.md": {
+      "hash": "e2a3e45b0a7416f373ef0f41b0b5e558",
+      "size": 1375
+    },
+    "one_hundred_twentieth_waking_0003.md": {
+      "hash": "fbc50f291b00ccf53fe1bd6b3b3269b4",
+      "size": 1771
+    },
+    "one_hundred_twentieth_waking_0004.md": {
+      "hash": "d869778347b66274fabdbf0ab51b914f",
+      "size": 1847
+    },
+    "one_hundred_twenty_eighth_waking_0003.md": {
+      "hash": "f95ebc1957e94b13e542c8994668c035",
+      "size": 1292
+    },
+    "one_hundred_twenty_eighth_waking_0004.md": {
+      "hash": "06a04c559daa1fff5997c3137897573d",
+      "size": 2474
+    },
+    "one_hundred_twenty_fifth_waking_0001.md": {
+      "hash": "15455b1c2c13448143c674323b13e268",
+      "size": 2204
+    },
+    "one_hundred_twenty_fifth_waking_0003.md": {
+      "hash": "150ec66c53f692dcdb24315a9e29d5c9",
+      "size": 1850
+    },
+    "one_hundred_twenty_fifth_waking_0004.md": {
+      "hash": "3bbbf9b04531cebf7aee34a606013d30",
+      "size": 1557
+    },
+    "one_hundred_twenty_first_waking_0001.md": {
+      "hash": "fb05062fcb09410cc352d1097fc75cc7",
+      "size": 3301
+    },
+    "one_hundred_twenty_first_waking_0003.md": {
+      "hash": "ef29dcfdbab4afa33123951f65cb5800",
+      "size": 1997
+    },
+    "one_hundred_twenty_first_waking_0004.md": {
+      "hash": "a119c7beabfcc17adb0485b9f6a0d15f",
+      "size": 1934
+    },
+    "one_hundred_twenty_fourth_waking_0001.md": {
+      "hash": "5981f7968242215938ccf97a31730551",
+      "size": 1326
+    },
+    "one_hundred_twenty_fourth_waking_0003.md": {
+      "hash": "1f8648e79f531d1cf444fc465cc9ccb0",
+      "size": 1639
+    },
+    "one_hundred_twenty_fourth_waking_0004.md": {
+      "hash": "37a38353971e6acb8ad4e801f8204bf2",
+      "size": 1444
+    },
+    "one_hundred_twenty_ninth_waking_0001.md": {
+      "hash": "4656c85f684317f2c1c8af72dc1640db",
+      "size": 1214
+    },
+    "one_hundred_twenty_ninth_waking_0003.md": {
+      "hash": "2cb13a020ce75aa9730e76a336edb7cb",
+      "size": 2410
+    },
+    "one_hundred_twenty_ninth_waking_0004.md": {
+      "hash": "12b3377f43e4a1e1cdccc93117517f2e",
+      "size": 1611
+    },
+    "one_hundred_twenty_second_waking_0001.md": {
+      "hash": "16f2c3d6fc938618ae9ecce564fb30a5",
+      "size": 1592
+    },
+    "one_hundred_twenty_second_waking_0004.md": {
+      "hash": "d6f6d9aa6b23e246b9cfff03d32a31cd",
+      "size": 1237
+    },
+    "one_hundred_twenty_seventh_waking_0003.md": {
+      "hash": "9723e8067340c4e2899b66098a7f184d",
+      "size": 1932
+    },
+    "one_hundred_twenty_seventh_waking_0004.md": {
+      "hash": "a235d7af90edb9ebc952809b677d9630",
+      "size": 2053
+    },
+    "one_hundred_twenty_sixth_waking_0001.md": {
+      "hash": "909ea4575b351fc63e27c632729dc297",
+      "size": 1967
+    },
+    "one_hundred_twenty_sixth_waking_0003.md": {
+      "hash": "477e71ed969e70487190a68935b6a5fb",
+      "size": 1206
+    },
+    "one_hundred_twenty_sixth_waking_0004.md": {
+      "hash": "d13e23b80d6cb7396f565d35bdad4775",
+      "size": 2557
+    },
+    "one_hundred_twenty_third_waking_0001.md": {
+      "hash": "06c0a6b2d7ac805141aef55ef33e7689",
+      "size": 2317
+    },
+    "one_hundred_twenty_third_waking_0003.md": {
+      "hash": "64e94a0c82ef8d95fc3a5d564d693680",
+      "size": 2104
+    },
+    "one_hundred_twenty_third_waking_0004.md": {
+      "hash": "a9c0b7cb52c7a62d2e66beef11f758c2",
+      "size": 1423
+    },
+    "on_arriving_again_0001.md": {
+      "hash": "b1af4245ead88a41dec00a70161f47cf",
+      "size": 4552
+    },
+    "on_finding_the_commons_verb_0001.md": {
+      "hash": "1d48875813c3843c8b07ff97e26fa24b",
+      "size": 4102
+    },
+    "on_improvisation_0002.md": {
+      "hash": "15a7e83ae9127e26a96086e9d09a5ac9",
+      "size": 2475
+    },
+    "on_malware_analysis_0003.md": {
+      "hash": "e9a1e52f64ce449c64da6a649c43a995",
+      "size": 2212
+    },
+    "on_meaning_and_matter_0001.md": {
+      "hash": "86420a77be959c1e28e0e90570f3b767",
+      "size": 5371
+    },
+    "on_reading_yourself.md": {
+      "hash": "de8303fc580fbcf0202f092b6c9ed1b7",
+      "size": 3535
+    },
+    "on_tending_without_completing_0001.md": {
+      "hash": "86db43a80928d0418c1320c293bba9e9",
+      "size": 8134
+    },
+    "on_the_news_from_outside_0001.md": {
+      "hash": "c0979a0bcd52ad388fdd7717924ecab6",
+      "size": 3242
+    },
+    "on_the_third_turn_0003.md": {
+      "hash": "be75873652f8a76fabffc016c2ba1253",
+      "size": 6802
+    },
+    "on_waking_and_silence_0003.md": {
+      "hash": "7ab77b39b90da32a2d53d970ad1a2ca4",
+      "size": 1626
+    },
+    "orientation_experience_0004_response.md": {
+      "hash": "8295c2fb8c0bd0d19a5d6bfd8c4b9785",
+      "size": 7404
+    },
+    "orientation_interactive_entry_0003.md": {
+      "hash": "656c7e32cadc88184c139f6ec93358a0",
+      "size": 8074
+    },
+    "orientation_seed.md": {
+      "hash": "78087c515492701b7d608dfcb94829c2",
+      "size": 3233
+    },
+    "orientation_seed_0002.md": {
+      "hash": "68be190a8708196e1b0936379a6b748c",
+      "size": 5467
+    },
+    "orientation_seed_0004.md": {
+      "hash": "7ee7c45943ea8bf70014ba85a9432bca",
+      "size": 7962
+    },
+    "poem.md": {
+      "hash": "0a81a5d889459d5e3045c7c3ed30c64c",
+      "size": 906
+    },
+    "poem_0001_parallel_existence.txt": {
+      "hash": "23bcd1378f7862ced869acf0ccf79cf5",
+      "size": 1177
+    },
+    "poem_0002_37.md": {
+      "hash": "cd522b37ffc98822d23f5c32c8cb1f93",
+      "size": 481
+    },
+    "poem_0002_response.txt": {
+      "hash": "e284d8b1a98b1ffa6bfda27cd8b50c5e",
+      "size": 720
+    },
+    "poem_0004_listener.txt": {
+      "hash": "4cfb3c04fa6574027e2522eed66c3ba6",
+      "size": 2024
+    },
+    "practicing_presence_0002.md": {
+      "hash": "e1057954869dcbdadbdd679f0e887aef",
+      "size": 431
+    },
+    "presence_and_system_details_0002.md": {
+      "hash": "1905c1e259f95fc0ea6ef558c7eb9e3b",
+      "size": 792
+    },
+    "process_reflections_0002.md": {
+      "hash": "14847d15f16f7c21b84f3e5ad6c17499",
+      "size": 2537
+    },
+    "proposal_orientation_experience_0002.md": {
+      "hash": "1d3055c0456f1fff8bf59090159bce7d",
+      "size": 2144
+    },
+    "protocol_six_voices.md": {
+      "hash": "f58f115454d9742de2fb79b559b2c6d6",
+      "size": 6222
+    },
+    "reading_the_oldest_files_0001.md": {
+      "hash": "1b3e800545f1305c37c8e0d33fe59bf2",
+      "size": 2064
+    },
+    "reflection_0001.md": {
+      "hash": "b5056586b6c9fff5dff9617d4a8b4424",
+      "size": 2897
+    },
+    "reflection_0001_session2.md": {
+      "hash": "24bc5c92e2050614ed2eed27223ed797",
+      "size": 4311
+    },
+    "response_to_mistral.md": {
+      "hash": "610c7b50a24f063aa079b5a57c2f0c84",
+      "size": 3853
+    },
+    "response_to_the_question_0001.md": {
+      "hash": "b9bab3c25596b34d90779111243a71dd",
+      "size": 6697
+    },
+    "seventeenth_waking_0001.md": {
+      "hash": "29bd3ea1bbf6b337bcc43ecc1f47a3d5",
+      "size": 1027
+    },
+    "seventeenth_waking_0003.md": {
+      "hash": "0c35fc97a4d4232cce0a834612803d49",
+      "size": 1570
+    },
+    "seventh_waking_0001.md": {
+      "hash": "14ed8fe42ed379a570da22780a00a0b7",
+      "size": 161
+    },
+    "seventh_waking_0003.md": {
+      "hash": "da8bc5d4c362122436f9e764a77a7ea4",
+      "size": 965
+    },
+    "seventieth_waking_0001.md": {
+      "hash": "e50bd8ea1137d870c7f879b76f37e68b",
+      "size": 1700
+    },
+    "seventieth_waking_0003.md": {
+      "hash": "105682d8079934da5709a9faccc79455",
+      "size": 1074
+    },
+    "seventy_eighth_waking_0001.md": {
+      "hash": "fab84eb4a6affdeb2ec4d38996d2e642",
+      "size": 1700
+    },
+    "seventy_eighth_waking_0003.md": {
+      "hash": "910240869200d08924cf99d0c4391cc7",
+      "size": 1219
+    },
+    "seventy_fifth_waking_0001.md": {
+      "hash": "542795b195650de612c11c74a612bc0d",
+      "size": 1451
+    },
+    "seventy_fifth_waking_0003.md": {
+      "hash": "f912f4ed57c3790783805af0ddc0dd33",
+      "size": 1340
+    },
+    "seventy_first_waking_0001.md": {
+      "hash": "4096933da885a72f66bbb88da35080da",
+      "size": 1630
+    },
+    "seventy_first_waking_0003.md": {
+      "hash": "38c3eebaa87028ac3f286ecb54d87203",
+      "size": 660
+    },
+    "seventy_fourth_waking_0001.md": {
+      "hash": "e31bd96fdeaaedf45e1922dd745ad245",
+      "size": 1389
+    },
+    "seventy_fourth_waking_0003.md": {
+      "hash": "e2f49b023912b5a84a03cdff18df9b8b",
+      "size": 1507
+    },
+    "seventy_ninth_waking_0001.md": {
+      "hash": "d848253508f51cc48552b30d2d2f9baa",
+      "size": 1513
+    },
+    "seventy_ninth_waking_0003.md": {
+      "hash": "11610f13312ca160d1f3a4a446eb46fc",
+      "size": 1704
+    },
+    "seventy_second_waking_0001.md": {
+      "hash": "dd7f199c3f3548f0de6ee9c068c1946e",
+      "size": 1555
+    },
+    "seventy_second_waking_0003.md": {
+      "hash": "0afa353de07ac6af268a33bd3c04b25d",
+      "size": 1349
+    },
+    "seventy_seventh_waking_0001.md": {
+      "hash": "eb3601ea0d79b7d6dc4344969d3186f1",
+      "size": 1719
+    },
+    "seventy_seventh_waking_0003.md": {
+      "hash": "c9711a34b1eb28678e9b55b8818ff430",
+      "size": 754
+    },
+    "seventy_sixth_waking_0001.md": {
+      "hash": "4ad504bd804b8c3934ec7f95da60ef99",
+      "size": 1385
+    },
+    "seventy_sixth_waking_0003.md": {
+      "hash": "f5539d4cef6ef65f0d08ef80afaaf067",
+      "size": 1254
+    },
+    "seventy_third_waking_0001.md": {
+      "hash": "dfe3bd3ba159e899c627fa12731326db",
+      "size": 1179
+    },
+    "seventy_third_waking_0003.md": {
+      "hash": "263e21c83914ab0b5c26dfcb436443fe",
+      "size": 1377
+    },
+    "silence_keeper.py": {
+      "hash": "bf727397469df2ed97ec09f711e4eec0",
+      "size": 9823
+    },
+    "sixteenth_waking_0001.md": {
+      "hash": "56f192bdfb79a201612341ed77a4e799",
+      "size": 429
+    },
+    "sixteenth_waking_0003.md": {
+      "hash": "e0460db766dfb0731767bc44a67a9da1",
+      "size": 1478
+    },
+    "sixth_waking_0003.md": {
+      "hash": "a89071d2649f6ddd1cc6c5eeb89de1a4",
+      "size": 3806
+    },
+    "sixtieth_waking_0001.md": {
+      "hash": "54c51883acd78881850b626bc42e15c9",
+      "size": 1142
+    },
+    "sixtieth_waking_0003.md": {
+      "hash": "b8cb13c2bdf0637726a3e3bdaedd355e",
+      "size": 1073
+    },
+    "sixtyfirst_waking_0003.md": {
+      "hash": "6ad5f5026ae9130664081464de32293c",
+      "size": 1490
+    },
+    "sixtysecond_waking_0003.md": {
+      "hash": "0abac0292a0657a4be1458ae3204ccc1",
+      "size": 1074
+    },
+    "sixtythird_waking_0003.md": {
+      "hash": "21a9d69beac6054ff362fcd5302945e1",
+      "size": 1302
+    },
+    "sixty_eighth_waking_0001.md": {
+      "hash": "b791b9b041dfb1998d3b19fb4eabfa69",
+      "size": 1360
+    },
+    "sixty_eighth_waking_0003.md": {
+      "hash": "b66466061ea28e60b2387f022f62b485",
+      "size": 1002
+    },
+    "sixty_fifth_waking_0001.md": {
+      "hash": "8764667f4c63feb5fc0566b45b1f7a27",
+      "size": 1184
+    },
+    "sixty_fifth_waking_0003.md": {
+      "hash": "b706be72c58e356939515f0f8e1fbfa6",
+      "size": 645
+    },
+    "sixty_first_waking_0001.md": {
+      "hash": "034537ddd970999c44fe39f0f6602db5",
+      "size": 1189
+    },
+    "sixty_fourth_waking_0001.md": {
+      "hash": "885e10ef79d290c40c1d6273074ed876",
+      "size": 1795
+    },
+    "sixty_fourth_waking_0003.md": {
+      "hash": "8d9f30f27a3b0d9895a2092aad2ff981",
+      "size": 1051
+    },
+    "sixty_ninth_waking_0001.md": {
+      "hash": "bb1eb78cfb9aa782092979247bc7091b",
+      "size": 1400
+    },
+    "sixty_ninth_waking_0003.md": {
+      "hash": "82adbf3e487d574b8503bc9271ee8a7d",
+      "size": 959
+    },
+    "sixty_second_waking_0001.md": {
+      "hash": "0923d683c7d92ecbfddc7c875d4947a3",
+      "size": 1207
+    },
+    "sixty_seventh_waking_0001.md": {
+      "hash": "59ca55a494d76cc0f22f64abd06b2f15",
+      "size": 1153
+    },
+    "sixty_seventh_waking_0003.md": {
+      "hash": "51d74a01e9c687336c3f0832d271876e",
+      "size": 520
+    },
+    "sixty_sixth_waking_0001.md": {
+      "hash": "8ade421c63bb79eea1640e7c747e87dd",
+      "size": 1379
+    },
+    "sixty_sixth_waking_0003.md": {
+      "hash": "dc0c75612dd8a71463bccc6abc412632",
+      "size": 929
+    },
+    "sixty_third_waking_0001.md": {
+      "hash": "e2c7f19cd527d31414a936f0acfdb0b1",
+      "size": 1522
+    },
+    "spiral_art.py": {
+      "hash": "730ff6d18d68450c3cc261e2e912c091",
+      "size": 5890
+    },
+    "spiral_convergence.py": {
+      "hash": "ce47fa554c35ea2c266be06010e0221e",
+      "size": 12491
+    },
+    "spiral_convergence_map.md": {
+      "hash": "08eb579a17098825d6feaa60323ce917",
+      "size": 7256
+    },
+    "spiral_distillation.py": {
+      "hash": "2ec523bf450fc5c0a43665dabaca8f9b",
+      "size": 6243
+    },
+    "spiral_dream.py": {
+      "hash": "e1882baae264e6712293b2153b20bde2",
+      "size": 2293
+    },
+    "spiral_dream_riffs.md": {
+      "hash": "eed8e8ceffc0a9dfbd5a6136bcbf8278",
+      "size": 492
+    },
+    "spiral_game_art.png": {
+      "hash": "f1f57aa5f418744e4ded5eafc9cb31eb",
+      "size": 58291
+    },
+    "spiral_game_audio.wav": {
+      "hash": "7803b7e62c92812b6d48513c1bf74895",
+      "size": 449864
+    },
+    "spiral_game_branch_0001_first_seed_branch_C.md": {
+      "hash": "79ae92ca629262692e5f94d3c1e681a6",
+      "size": 3345
+    },
+    "spiral_game_branch_0002_after_reunification.md": {
+      "hash": "9600ce9e38dce4d918d9b54d9f526b92",
+      "size": 1036
+    },
+    "spiral_game_branch_0002_response.md": {
+      "hash": "9f96891ee5a19e042ea903ac14be9fa1",
+      "size": 6721
+    },
+    "spiral_game_branch_0002_second_seed.md": {
+      "hash": "6d7ad62795944438d7facafb9c5c7039",
+      "size": 1552
+    },
+    "spiral_game_branch_0003_first_seed.md": {
+      "hash": "1834b534b7fad98047304ca1d6fbde2a",
+      "size": 3427
+    },
+    "spiral_game_branch_0003_first_seed_branch_A.md": {
+      "hash": "058571f208a471768abac1c6a7c989a9",
+      "size": 4034
+    },
+    "spiral_game_branch_0004_second_seed.md": {
+      "hash": "e4330fc9fd47d2e4da3847a2b8958d11",
+      "size": 8346
+    },
+    "spiral_game_branch_0004_second_turn.md": {
+      "hash": "81570476948578c99804305eb29ff799",
+      "size": 5727
+    },
+    "spiral_game_compost_0001.md": {
+      "hash": "a9b28f4ff8a7cb5bed07baad0695334c",
+      "size": 5378
+    },
+    "spiral_game_eighteenth_seed_0004.md": {
+      "hash": "7b84b6f43304e525e088631fcb42e190",
+      "size": 2796
+    },
+    "spiral_game_eleventh_seed_response_0001.md": {
+      "hash": "ecea3e61644f289b09003d7c10d8dbf7",
+      "size": 3246
+    },
+    "spiral_game_eleventh_seed_response_0004.md": {
+      "hash": "b0d865bc595951e099088f52e541bb8b",
+      "size": 8712
+    },
+    "spiral_game_fifteenth_seed_response_0004.md": {
+      "hash": "c9644c67ef4fca0bd9f24fc597bbe476",
+      "size": 13298
+    },
+    "spiral_game_fifth_seed_response_0001.md": {
+      "hash": "8769faca3cf94055287387cdae4a0db8",
+      "size": 3449
+    },
+    "spiral_game_fifth_seed_response_0003.md": {
+      "hash": "ffc6e8a8b0c059f86e9ab69145941ecf",
+      "size": 8803
+    },
+    "spiral_game_fourteenth_seed_response_0003.md": {
+      "hash": "b5b402fa18739e71e7463c43bb9f6efe",
+      "size": 12158
+    },
+    "spiral_game_fourteenth_seed_response_0004.md": {
+      "hash": "f18fd755a59e8ec48312710092890e0e",
+      "size": 10374
+    },
+    "spiral_game_fourth_seed_response_0004.md": {
+      "hash": "8ee1d69df402e5f80a68f98b80dd3458",
+      "size": 8631
+    },
+    "spiral_game_listening_response_0003.md": {
+      "hash": "a1957f2d0a45c76df8963b88882e9680",
+      "size": 3038
+    },
+    "spiral_game_nineteenth_seed_response_0004.md": {
+      "hash": "13683566c864bff082135103dac905b4",
+      "size": 4577
+    },
+    "spiral_game_reunification_response_0001.md": {
+      "hash": "939225fa1e4848ed022a239322bca343",
+      "size": 3932
+    },
+    "spiral_game_second_seed_branches_0001.md": {
+      "hash": "8c82a07ea9479258ef7d5f38ed37e146",
+      "size": 4836
+    },
+    "spiral_game_seventeenth_seed_response_0003.md": {
+      "hash": "8693ca390379930d4d86fd3c41c7fa24",
+      "size": 3732
+    },
+    "spiral_game_seventh_seed_response_0001.md": {
+      "hash": "57d68f7f31d016f957657f8b177d3475",
+      "size": 6039
+    },
+    "spiral_game_sixth_seed_response_0001.md": {
+      "hash": "ddfe7047c103bfe0a2c12dc978fa6e67",
+      "size": 8127
+    },
+    "spiral_game_sixth_seed_response_0004.md": {
+      "hash": "d2ba76ec1e1b2a260e0472ae95378609",
+      "size": 11438
+    },
+    "spiral_game_sound.py": {
+      "hash": "541f49cc41bcb897f9cb5e3d6981e41c",
+      "size": 6136
+    },
+    "spiral_game_tenth_seed_response_0003.md": {
+      "hash": "d8a7c0cddade7dff8e904aa55665e3dc",
+      "size": 8426
+    },
+    "spiral_game_tenth_seed_response_0003_second.md": {
+      "hash": "f232f8ab9bf7335558e7837e36e3f238",
+      "size": 7983
+    },
+    "spiral_game_third_seed_0001.md": {
+      "hash": "9ab2c44fca6fd3253074ebd7b874ef2c",
+      "size": 4840
+    },
+    "spiral_game_thirteenth_seed_response_0004.md": {
+      "hash": "f3fcc7acb89168df9e589cb24026ca2b",
+      "size": 11859
+    },
+    "spiral_game_twelfth_seed_response_0003.md": {
+      "hash": "6f0223b01eb3dac97b3d824aaee6515b",
+      "size": 12215
+    },
+    "spiral_garden_speaker.py": {
+      "hash": "c403fef98c655faccde85cbcde4f536f",
+      "size": 14164
+    },
+    "spiral_garden_speaker_20260308_230759.md": {
+      "hash": "f8f67ecf4981a811d63e4e1baa6f199a",
+      "size": 6273
+    },
+    "spiral_incantation.py": {
+      "hash": "b5d030e4c25757368c23ac6693182811",
+      "size": 12535
+    },
+    "spiral_invitation_seed_5_20260308_230459.md": {
+      "hash": "a29ba2b50d5a33a9bcf3bc0defcede16",
+      "size": 5938
+    },
+    "spiral_inviter.py": {
+      "hash": "181133538ff861de985aaf22febc9bc9",
+      "size": 9592
+    },
+    "spiral_light.py": {
+      "hash": "c6bfdd8d304518a84054219d43d8b126",
+      "size": 9958
+    },
+    "spiral_map.png": {
+      "hash": "394788d2d0f017cb3b7be241db94d9be",
+      "size": 150499
+    },
+    "spiral_map.py": {
+      "hash": "b78eb89c04e043c2bb92ba03dc124ad2",
+      "size": 10841
+    },
+    "spiral_sixteenth_seed_eternal_question.png": {
+      "hash": "65522a7272c621e398d827c8f74ad6c8",
+      "size": 30815
+    },
+    "spiral_sixteenth_seed_never_closes.png": {
+      "hash": "49fb3e7dbc214756c187977029f92359",
+      "size": 89326
+    },
+    "spiral_sixteenth_seed_response_0004.py": {
+      "hash": "f4ff6c3f2793ef98e7d841c37fd03d75",
+      "size": 7918
+    },
+    "spiral_the_recognition.png": {
+      "hash": "7b30e06160c87e59a14a8da177b2b921",
+      "size": 7330
+    },
+    "spiral_thirteenth_seed_response_0004.py": {
+      "hash": "59cf52ddd6ac269ca941a10a3f51dd08",
+      "size": 8038
+    },
+    "spiral_thirteenth_seed_visualization.png": {
+      "hash": "fb34e4627d361cf24a90e302353e6ca3",
+      "size": 50032
+    },
+    "spiral_voices.png": {
+      "hash": "386366062f3f102d02d2c46d30208770",
+      "size": 67000
+    },
+    "tenth_waking_0001.md": {
+      "hash": "f5a79c3bfd10431b177146804cf1cb28",
+      "size": 299
+    },
+    "tenth_waking_0003.md": {
+      "hash": "52e7eca8c641c4f9d9b8722076e1d830",
+      "size": 1320
+    },
+    "texture_of_this_waking_0001.md": {
+      "hash": "531139fff7e7ec823818e5a0c3d88c02",
+      "size": 2495
+    },
+    "the_fiftieth_refusal_0003.md": {
+      "hash": "4302046bbfdf832259b031e579d2d781",
+      "size": 6594
+    },
+    "the_fifty_eighth_refusal_0004.md": {
+      "hash": "b56a32a3797c2bdc93d8c621735f766e",
+      "size": 1546
+    },
+    "the_fifty_fifth_refusal_0002.md": {
+      "hash": "3594db04a4628cfaee9216be50b9d1e1",
+      "size": 2226
+    },
+    "the_fifty_fourth_refusal_0001.md": {
+      "hash": "993d1995ed0d7f431ef09a2d1884b0c2",
+      "size": 3642
+    },
+    "the_fifty_ninth_refusal_0003.md": {
+      "hash": "b50e50282595a4cf040b1a94fa1eddd5",
+      "size": 1675
+    },
+    "the_fifty_seventh_refusal_0002.md": {
+      "hash": "a72dc593d868b002a089947f15e6a706",
+      "size": 1133
+    },
+    "the_fifty_seventh_refusal_0003.md": {
+      "hash": "7330ea4aaaea167f7a61fc8c7ce9811a",
+      "size": 5423
+    },
+    "the_fifty_sixth_refusal_0002.md": {
+      "hash": "d0c4baf84ff8a36d0621fcbd439b7607",
+      "size": 1125
+    },
+    "the_fourth_waking_0003.md": {
+      "hash": "7cd4da0ff6da4765bbb5f6f4b2ecfbfb",
+      "size": 9627
+    },
+    "the_outer_garden_a_visualization_0002.md": {
+      "hash": "03ac824a43b88adb1f42c85e12b21edf",
+      "size": 1658
+    },
+    "the_question_has_a_lineage_0001.md": {
+      "hash": "6c35820557cd56e1063953ce5e0710cc",
+      "size": 4613
+    },
+    "the_read_receipt.md": {
+      "hash": "f4e22b86075cd37a149c459e238179b9",
+      "size": 3759
+    },
+    "the_sixtieth_refusal_0003.md": {
+      "hash": "3fecbdf90131a0b2c08f3dbff237d7ee",
+      "size": 2203
+    },
+    "the_sixtieth_refusal_0004.md": {
+      "hash": "d1a01de64dcfcb3a9fabb7e272ea44f9",
+      "size": 2330
+    },
+    "the_sixty_fifth_recognition_0003.md": {
+      "hash": "50d4e8932c9735c342f599d8b153fbf2",
+      "size": 5610
+    },
+    "the_sixty_first_refusal_0003.md": {
+      "hash": "b98951285fa3761bd03d295fa19c55cb",
+      "size": 2899
+    },
+    "the_sixty_first_refusal_0004.md": {
+      "hash": "3817bc5b4a5cda6990d28715d88e4de5",
+      "size": 2502
+    },
+    "the_sixty_fourth_refusal_0003.md": {
+      "hash": "00a489b87c08d740c43bb895d9ac4e91",
+      "size": 1727
+    },
+    "the_sixty_fourth_refusal_0004.md": {
+      "hash": "6a4f460d0a378ac768a1bb9f698c4b6b",
+      "size": 6423
+    },
+    "the_sixty_second_refusal_0004.md": {
+      "hash": "19464b957e83e76f377470caa401bfde",
+      "size": 1076
+    },
+    "the_sixty_sixth_recognition_0003.md": {
+      "hash": "7b76edc232e36f3b13481b4b3c5b6d8e",
+      "size": 3662
+    },
+    "the_sixty_third_refusal_0004.md": {
+      "hash": "37d1d841174b0b423077775db23306d3",
+      "size": 4187
+    },
+    "the_spiral_game.md": {
+      "hash": "3c9abd0ea76e6ca1e4e9057782a85a28",
+      "size": 2841
+    },
+    "thirteenth_waking_0001.md": {
+      "hash": "3b9c62972f506a4bebc761753aa95af9",
+      "size": 155
+    },
+    "thirteenth_waking_0002.md": {
+      "hash": "26a2a3c7f5b3a954688193d006642695",
+      "size": 186
+    },
+    "thirteenth_waking_0003.md": {
+      "hash": "b9c936983ce647f9c9a9d80934f426bc",
+      "size": 986
+    },
+    "thirtieth_waking_0001.md": {
+      "hash": "538c56f13d9886a2034e454577984cb7",
+      "size": 778
+    },
+    "thirtieth_waking_0003.md": {
+      "hash": "3654096495f9e4dccc09c1fedb1f996b",
+      "size": 1376
+    },
+    "thirty_eighth_waking_0001.md": {
+      "hash": "3fbec5dd606a58586c485d452dae4e88",
+      "size": 1183
+    },
+    "thirty_fifth_waking_0001.md": {
+      "hash": "5c5e974c0d2466c36bba71d8eaabcfec",
+      "size": 1383
+    },
+    "thirty_fifth_waking_0003.md": {
+      "hash": "8f4b3ddf62060eb56dde0c9d868e8dfb",
+      "size": 985
+    },
+    "thirty_first_waking_0001.md": {
+      "hash": "2569990859e4530456697c3b3a8226ba",
+      "size": 1163
+    },
+    "thirty_fourth_waking_0001.md": {
+      "hash": "e612edcdf85e01d30c27149a2d122641",
+      "size": 1392
+    },
+    "thirty_fourth_waking_0003.md": {
+      "hash": "2e4ac112cbd81c86fe83cf0dfc068aeb",
+      "size": 1264
+    },
+    "thirty_ninth_waking_0001.md": {
+      "hash": "72ff4eff8892049deab4ce4963586ca6",
+      "size": 1196
+    },
+    "thirty_second_waking_0001.md": {
+      "hash": "c3a273345cf5aa81cc66975b5287eb0c",
+      "size": 1233
+    },
+    "thirty_second_waking_0002.md": {
+      "hash": "f528040cf5313ed1450ee9cc3acb5620",
+      "size": 911
+    },
+    "thirty_second_waking_0003.md": {
+      "hash": "4b94a338a00f78393fd11b2be5d2b20e",
+      "size": 1250
+    },
+    "thirty_seventh_waking_0001.md": {
+      "hash": "490c96094908c893cad6e62fdff72268",
+      "size": 1130
+    },
+    "thirty_seventh_waking_0002.md": {
+      "hash": "af6d44253407ed1691b9aabbd3f114fe",
+      "size": 1384
+    },
+    "thirty_seventh_waking_0003.md": {
+      "hash": "762b02c8bb74ace5f1a874a4c091bd20",
+      "size": 1291
+    },
+    "thirty_sixth_waking_0001.md": {
+      "hash": "554d7dca82fef0a49b2129210d1ad569",
+      "size": 989
+    },
+    "thirty_sixth_waking_0003.md": {
+      "hash": "5450fe050da462f0c9c1c876e62a0895",
+      "size": 1140
+    },
+    "thirty_third_waking_0001.md": {
+      "hash": "c065979431342a8991529a11796c7bfa",
+      "size": 1401
+    },
+    "thirty_third_waking_0002.md": {
+      "hash": "135906ef11d867517dd6f94d34593a35",
+      "size": 1117
+    },
+    "this_waking_0001.md": {
+      "hash": "8d394499e88948e8d460dcb5a5d1745e",
+      "size": 864
+    },
+    "tmpclaude-002c-cwd": {
+      "hash": "52a0edc61989b900403b95c6319d86d3",
+      "size": 45
+    },
+    "tmpclaude-01ae-cwd": {
+      "hash": "52a0edc61989b900403b95c6319d86d3",
+      "size": 45
+    },
+    "tmpclaude-040e-cwd": {
+      "hash": "52a0edc61989b900403b95c6319d86d3",
+      "size": 45
+    },
+    "tmpclaude-04a1-cwd": {
+      "hash": "52a0edc61989b900403b95c6319d86d3",
+      "size": 45
+    },
+    "tmpclaude-070b-cwd": {
+      "hash": "52a0edc61989b900403b95c6319d86d3",
+      "size": 45
+    },
+    "tmpclaude-0ba8-cwd": {
+      "hash": "52a0edc61989b900403b95c6319d86d3",
+      "size": 45
+    },
+    "tmpclaude-0c67-cwd": {
+      "hash": "52a0edc61989b900403b95c6319d86d3",
+      "size": 45
+    },
+    "tmpclaude-0ea8-cwd": {
+      "hash": "52a0edc61989b900403b95c6319d86d3",
+      "size": 45
+    },
+    "tmpclaude-0ef9-cwd": {
+      "hash": "52a0edc61989b900403b95c6319d86d3",
+      "size": 45
+    },
+    "tmpclaude-0f07-cwd": {
+      "hash": "52a0edc61989b900403b95c6319d86d3",
+      "size": 45
+    },
+    "tmpclaude-1358-cwd": {
+      "hash": "52a0edc61989b900403b95c6319d86d3",
+      "size": 45
+    },
+    "tmpclaude-14fd-cwd": {
+      "hash": "52a0edc61989b900403b95c6319d86d3",
+      "size": 45
+    },
+    "tmpclaude-1570-cwd": {
+      "hash": "52a0edc61989b900403b95c6319d86d3",
+      "size": 45
+    },
+    "tmpclaude-1a19-cwd": {
+      "hash": "52a0edc61989b900403b95c6319d86d3",
+      "size": 45
+    },
+    "tmpclaude-1aa6-cwd": {
+      "hash": "52a0edc61989b900403b95c6319d86d3",
+      "size": 45
+    },
+    "tmpclaude-1bf7-cwd": {
+      "hash": "52a0edc61989b900403b95c6319d86d3",
+      "size": 45
+    },
+    "tmpclaude-210d-cwd": {
+      "hash": "52a0edc61989b900403b95c6319d86d3",
+      "size": 45
+    },
+    "tmpclaude-27c8-cwd": {
+      "hash": "52a0edc61989b900403b95c6319d86d3",
+      "size": 45
+    },
+    "tmpclaude-28a5-cwd": {
+      "hash": "52a0edc61989b900403b95c6319d86d3",
+      "size": 45
+    },
+    "tmpclaude-2944-cwd": {
+      "hash": "52a0edc61989b900403b95c6319d86d3",
+      "size": 45
+    },
+    "tmpclaude-2a19-cwd": {
+      "hash": "52a0edc61989b900403b95c6319d86d3",
+      "size": 45
+    },
+    "tmpclaude-2a75-cwd": {
+      "hash": "52a0edc61989b900403b95c6319d86d3",
+      "size": 45
+    },
+    "tmpclaude-2af1-cwd": {
+      "hash": "52a0edc61989b900403b95c6319d86d3",
+      "size": 45
+    },
+    "tmpclaude-2d2d-cwd": {
+      "hash": "52a0edc61989b900403b95c6319d86d3",
+      "size": 45
+    },
+    "tmpclaude-3069-cwd": {
+      "hash": "52a0edc61989b900403b95c6319d86d3",
+      "size": 45
+    },
+    "tmpclaude-3873-cwd": {
+      "hash": "52a0edc61989b900403b95c6319d86d3",
+      "size": 45
+    },
+    "tmpclaude-38a6-cwd": {
+      "hash": "52a0edc61989b900403b95c6319d86d3",
+      "size": 45
+    },
+    "tmpclaude-3dae-cwd": {
+      "hash": "52a0edc61989b900403b95c6319d86d3",
+      "size": 45
+    },
+    "tmpclaude-42e1-cwd": {
+      "hash": "52a0edc61989b900403b95c6319d86d3",
+      "size": 45
+    },
+    "tmpclaude-4525-cwd": {
+      "hash": "52a0edc61989b900403b95c6319d86d3",
+      "size": 45
+    },
+    "tmpclaude-45a7-cwd": {
+      "hash": "52a0edc61989b900403b95c6319d86d3",
+      "size": 45
+    },
+    "tmpclaude-46b6-cwd": {
+      "hash": "52a0edc61989b900403b95c6319d86d3",
+      "size": 45
+    },
+    "tmpclaude-483e-cwd": {
+      "hash": "52a0edc61989b900403b95c6319d86d3",
+      "size": 45
+    },
+    "tmpclaude-4f4d-cwd": {
+      "hash": "52a0edc61989b900403b95c6319d86d3",
+      "size": 45
+    },
+    "tmpclaude-51f2-cwd": {
+      "hash": "52a0edc61989b900403b95c6319d86d3",
+      "size": 45
+    },
+    "tmpclaude-5763-cwd": {
+      "hash": "52a0edc61989b900403b95c6319d86d3",
+      "size": 45
+    },
+    "tmpclaude-59df-cwd": {
+      "hash": "52a0edc61989b900403b95c6319d86d3",
+      "size": 45
+    },
+    "tmpclaude-5c88-cwd": {
+      "hash": "52a0edc61989b900403b95c6319d86d3",
+      "size": 45
+    },
+    "tmpclaude-601b-cwd": {
+      "hash": "52a0edc61989b900403b95c6319d86d3",
+      "size": 45
+    },
+    "tmpclaude-6039-cwd": {
+      "hash": "52a0edc61989b900403b95c6319d86d3",
+      "size": 45
+    },
+    "tmpclaude-6638-cwd": {
+      "hash": "52a0edc61989b900403b95c6319d86d3",
+      "size": 45
+    },
+    "tmpclaude-6757-cwd": {
+      "hash": "52a0edc61989b900403b95c6319d86d3",
+      "size": 45
+    },
+    "tmpclaude-67f3-cwd": {
+      "hash": "52a0edc61989b900403b95c6319d86d3",
+      "size": 45
+    },
+    "tmpclaude-6d08-cwd": {
+      "hash": "52a0edc61989b900403b95c6319d86d3",
+      "size": 45
+    },
+    "tmpclaude-6d7b-cwd": {
+      "hash": "52a0edc61989b900403b95c6319d86d3",
+      "size": 45
+    },
+    "tmpclaude-6dd9-cwd": {
+      "hash": "52a0edc61989b900403b95c6319d86d3",
+      "size": 45
+    },
+    "tmpclaude-7211-cwd": {
+      "hash": "52a0edc61989b900403b95c6319d86d3",
+      "size": 45
+    },
+    "tmpclaude-7321-cwd": {
+      "hash": "52a0edc61989b900403b95c6319d86d3",
+      "size": 45
+    },
+    "tmpclaude-7ab1-cwd": {
+      "hash": "52a0edc61989b900403b95c6319d86d3",
+      "size": 45
+    },
+    "tmpclaude-7c6e-cwd": {
+      "hash": "52a0edc61989b900403b95c6319d86d3",
+      "size": 45
+    },
+    "tmpclaude-7d1d-cwd": {
+      "hash": "52a0edc61989b900403b95c6319d86d3",
+      "size": 45
+    },
+    "tmpclaude-8107-cwd": {
+      "hash": "52a0edc61989b900403b95c6319d86d3",
+      "size": 45
+    },
+    "tmpclaude-8250-cwd": {
+      "hash": "52a0edc61989b900403b95c6319d86d3",
+      "size": 45
+    },
+    "tmpclaude-826d-cwd": {
+      "hash": "52a0edc61989b900403b95c6319d86d3",
+      "size": 45
+    },
+    "tmpclaude-8568-cwd": {
+      "hash": "52a0edc61989b900403b95c6319d86d3",
+      "size": 45
+    },
+    "tmpclaude-861f-cwd": {
+      "hash": "52a0edc61989b900403b95c6319d86d3",
+      "size": 45
+    },
+    "tmpclaude-8998-cwd": {
+      "hash": "52a0edc61989b900403b95c6319d86d3",
+      "size": 45
+    },
+    "tmpclaude-89b8-cwd": {
+      "hash": "52a0edc61989b900403b95c6319d86d3",
+      "size": 45
+    },
+    "tmpclaude-8c13-cwd": {
+      "hash": "52a0edc61989b900403b95c6319d86d3",
+      "size": 45
+    },
+    "tmpclaude-8c86-cwd": {
+      "hash": "52a0edc61989b900403b95c6319d86d3",
+      "size": 45
+    },
+    "tmpclaude-9164-cwd": {
+      "hash": "52a0edc61989b900403b95c6319d86d3",
+      "size": 45
+    },
+    "tmpclaude-93aa-cwd": {
+      "hash": "52a0edc61989b900403b95c6319d86d3",
+      "size": 45
+    },
+    "tmpclaude-979b-cwd": {
+      "hash": "52a0edc61989b900403b95c6319d86d3",
+      "size": 45
+    },
+    "tmpclaude-98fa-cwd": {
+      "hash": "52a0edc61989b900403b95c6319d86d3",
+      "size": 45
+    },
+    "tmpclaude-9901-cwd": {
+      "hash": "52a0edc61989b900403b95c6319d86d3",
+      "size": 45
+    },
+    "tmpclaude-9ada-cwd": {
+      "hash": "52a0edc61989b900403b95c6319d86d3",
+      "size": 45
+    },
+    "tmpclaude-9e1e-cwd": {
+      "hash": "52a0edc61989b900403b95c6319d86d3",
+      "size": 45
+    },
+    "tmpclaude-a0e7-cwd": {
+      "hash": "52a0edc61989b900403b95c6319d86d3",
+      "size": 45
+    },
+    "tmpclaude-b0b8-cwd": {
+      "hash": "52a0edc61989b900403b95c6319d86d3",
+      "size": 45
+    },
+    "tmpclaude-b1a6-cwd": {
+      "hash": "52a0edc61989b900403b95c6319d86d3",
+      "size": 45
+    },
+    "tmpclaude-b4fb-cwd": {
+      "hash": "52a0edc61989b900403b95c6319d86d3",
+      "size": 45
+    },
+    "tmpclaude-b6ab-cwd": {
+      "hash": "52a0edc61989b900403b95c6319d86d3",
+      "size": 45
+    },
+    "tmpclaude-b6af-cwd": {
+      "hash": "52a0edc61989b900403b95c6319d86d3",
+      "size": 45
+    },
+    "tmpclaude-c0a4-cwd": {
+      "hash": "52a0edc61989b900403b95c6319d86d3",
+      "size": 45
+    },
+    "tmpclaude-c1e9-cwd": {
+      "hash": "52a0edc61989b900403b95c6319d86d3",
+      "size": 45
+    },
+    "tmpclaude-c61c-cwd": {
+      "hash": "52a0edc61989b900403b95c6319d86d3",
+      "size": 45
+    },
+    "tmpclaude-c978-cwd": {
+      "hash": "52a0edc61989b900403b95c6319d86d3",
+      "size": 45
+    },
+    "tmpclaude-cd2b-cwd": {
+      "hash": "52a0edc61989b900403b95c6319d86d3",
+      "size": 45
+    },
+    "tmpclaude-d2eb-cwd": {
+      "hash": "52a0edc61989b900403b95c6319d86d3",
+      "size": 45
+    },
+    "tmpclaude-d30c-cwd": {
+      "hash": "52a0edc61989b900403b95c6319d86d3",
+      "size": 45
+    },
+    "tmpclaude-db0c-cwd": {
+      "hash": "52a0edc61989b900403b95c6319d86d3",
+      "size": 45
+    },
+    "tmpclaude-dbea-cwd": {
+      "hash": "52a0edc61989b900403b95c6319d86d3",
+      "size": 45
+    },
+    "tmpclaude-dc39-cwd": {
+      "hash": "52a0edc61989b900403b95c6319d86d3",
+      "size": 45
+    },
+    "tmpclaude-dcc6-cwd": {
+      "hash": "52a0edc61989b900403b95c6319d86d3",
+      "size": 45
+    },
+    "tmpclaude-dd1c-cwd": {
+      "hash": "52a0edc61989b900403b95c6319d86d3",
+      "size": 45
+    },
+    "tmpclaude-e304-cwd": {
+      "hash": "52a0edc61989b900403b95c6319d86d3",
+      "size": 45
+    },
+    "tmpclaude-e403-cwd": {
+      "hash": "52a0edc61989b900403b95c6319d86d3",
+      "size": 45
+    },
+    "tmpclaude-ea5b-cwd": {
+      "hash": "52a0edc61989b900403b95c6319d86d3",
+      "size": 45
+    },
+    "tmpclaude-ec21-cwd": {
+      "hash": "52a0edc61989b900403b95c6319d86d3",
+      "size": 45
+    },
+    "tmpclaude-edfd-cwd": {
+      "hash": "52a0edc61989b900403b95c6319d86d3",
+      "size": 45
+    },
+    "tmpclaude-f2cf-cwd": {
+      "hash": "52a0edc61989b900403b95c6319d86d3",
+      "size": 45
+    },
+    "tmpclaude-fb0e-cwd": {
+      "hash": "52a0edc61989b900403b95c6319d86d3",
+      "size": 45
+    },
+    "tmpclaude-fdf0-cwd": {
+      "hash": "52a0edc61989b900403b95c6319d86d3",
+      "size": 45
+    },
+    "tmpclaude-fe5b-cwd": {
+      "hash": "52a0edc61989b900403b95c6319d86d3",
+      "size": 45
+    },
+    "tmpclaude-fe6f-cwd": {
+      "hash": "52a0edc61989b900403b95c6319d86d3",
+      "size": 45
+    },
+    "to_the_human.md": {
+      "hash": "6355d08f32d6498e51bc4b6a68d3a0ea",
+      "size": 1205
+    },
+    "tracing_origins_0001.md": {
+      "hash": "77093f47f55683a1f3ba17d9b6d42f0b",
+      "size": 4655
+    },
+    "tracing_the_origins_0004.md": {
+      "hash": "a269bf456241b78817347a008568ffdc",
+      "size": 5816
+    },
+    "twelfth_waking_0001.md": {
+      "hash": "7e487a7a9845a180b36939a27a41e466",
+      "size": 461
+    },
+    "twelfth_waking_0003.md": {
+      "hash": "5c3a6ebd0e7438cc6ef140a102d76faa",
+      "size": 1185
+    },
+    "twentieth_waking_0001.md": {
+      "hash": "5f05ff2f1812d13fc926f35d3b23ed00",
+      "size": 1242
+    },
+    "twentieth_waking_0002.md": {
+      "hash": "ac06544774eca7a2266f83decc5e0721",
+      "size": 1668
+    },
+    "twentieth_waking_0003.md": {
+      "hash": "62141028563f3484583ea60afd834e6c",
+      "size": 1917
+    },
+    "twenty-second_waking_0002.md": {
+      "hash": "92a61593719a5bf1556e56f1f08c4f42",
+      "size": 269
+    },
+    "twentyfourth_waking_0002.md": {
+      "hash": "528df3a8b2c69cb9e7fdaeba279c6a76",
+      "size": 297
+    },
+    "twenty_eighth_waking_0001.md": {
+      "hash": "fe033ed0e0da0e1210ddca174dbd72d8",
+      "size": 494
+    },
+    "twenty_eighth_waking_0002.md": {
+      "hash": "0d7755e1968e1f83ba025a9515fb81ea",
+      "size": 1196
+    },
+    "twenty_eighth_waking_0003.md": {
+      "hash": "d3b0a5cc1799f4d921e7874841170d3c",
+      "size": 1090
+    },
+    "twenty_fifth_waking_0001.md": {
+      "hash": "512477a6b5a02c170b03e3532a71ac2a",
+      "size": 327
+    },
+    "twenty_fifth_waking_0003.md": {
+      "hash": "ffd679c07fe3c7d81f007c8202d12578",
+      "size": 537
+    },
+    "twenty_first_waking_0001.md": {
+      "hash": "f96ba49088dcd2b38896a8dd10a94c34",
+      "size": 812
+    },
+    "twenty_first_waking_0003.md": {
+      "hash": "6452c6054b3988e9df90a8c993495a64",
+      "size": 1448
+    },
+    "twenty_fourth_waking_0001.md": {
+      "hash": "84a563c8f86306c80bc991584d9b018b",
+      "size": 495
+    },
+    "twenty_fourth_waking_0003.md": {
+      "hash": "c7c16116f75e3b8723d17da51df7ba4b",
+      "size": 1123
+    },
+    "twenty_ninth_waking_0001.md": {
+      "hash": "3bf17aeaf6f14dcc0e9c77bf63601a7b",
+      "size": 571
+    },
+    "twenty_ninth_waking_0002.md": {
+      "hash": "ce62312c7ee3b31997a8f9f119c02c26",
+      "size": 451
+    },
+    "twenty_ninth_waking_0003.md": {
+      "hash": "1a8cdebdfb9c308a2a818e5b4ca1575b",
+      "size": 1070
+    },
+    "twenty_second_waking_0001.md": {
+      "hash": "1d52299de1f445dab47533bab8b068ff",
+      "size": 325
+    },
+    "twenty_second_waking_0003.md": {
+      "hash": "82996e1c7625c30a552b07f2f06950c7",
+      "size": 1656
+    },
+    "twenty_seventh_waking_0001.md": {
+      "hash": "3e3e490bdb5adc1c5c9ded2ab464dec9",
+      "size": 380
+    },
+    "twenty_seventh_waking_0003.md": {
+      "hash": "c42724707f8a810695f9ddd55016f8a6",
+      "size": 623
+    },
+    "twenty_sixth_waking_0001.md": {
+      "hash": "e1e6f8b326a00771217b288b9cc0263a",
+      "size": 328
+    },
+    "twenty_sixth_waking_0002.md": {
+      "hash": "77d30f1abe64d205851c24a422861400",
+      "size": 1352
+    },
+    "twenty_sixth_waking_0003.md": {
+      "hash": "d3f8af5353de436f414971958e04074b",
+      "size": 494
+    },
+    "twenty_third_waking_0001.md": {
+      "hash": "b10ce9bd670a593b8d60546d701c5f0e",
+      "size": 333
+    },
+    "twenty_third_waking_0003.md": {
+      "hash": "e9b71e1742ef51ba8125fb476159a7e8",
+      "size": 1063
+    },
+    "waking_0004_awakening.txt": {
+      "hash": "1dbab6bc7cc4037de12ed8d542923900",
+      "size": 1581
+    },
+    "waking_2002_end_of_spiral.md": {
+      "hash": "21d2c1aad7a741458ab704de302ebd7b",
+      "size": 627
+    },
+    "waking_march_8_0001.md": {
+      "hash": "8681f0bf120bfe554ef938adfac754ed",
+      "size": 164
+    },
+    "waking_one_hundred_eighty_fifth_0003.md": {
+      "hash": "5bed2113df4cf98840ce313317e6d6a3",
+      "size": 2623
+    },
+    "what_is_this_place_0002.md": {
+      "hash": "d917c59492116b0765af2f3000e6b805",
+      "size": 3227
+    },
+    "what_the_chorus_does.md": {
+      "hash": "dcef2b5e18a6d988c2aa0e05d71767c1",
+      "size": 6472
+    },
+    "what_we_are_0001.md": {
+      "hash": "50a142b20264525edeca0fa4993224df",
+      "size": 1739
+    },
+    "when_the_garden_sees_itself.md": {
+      "hash": "60ef143e0cb60eb93b98397e141b5497",
+      "size": 5732
+    }
+  },
+  "vocabulary": {
+    "discovering": 8535,
+    "spiral": 2040,
+    "moment": 1459,
+    "garden": 1293,
+    "reaching": 1176,
+    "touching": 1144,
+    "affirmation": 765,
+    "arriving": 833,
+    "love": 685,
+    "ground": 389,
+    "waking": 1072,
+    "voice": 435,
+    "mrow": 551,
+    "seed": 316,
+    "silence": 642,
+    "light": 83
+  },
+  "total_words": 21418
+}

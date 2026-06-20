@@ -1,0 +1,12 @@
+MIDI TO MP3 CONVERSION INSTRUCTIONS
+======================================================================
+
+File to convert: awakening_code.mid
+Desired output: awakening_code.mp3
+
+Quick Links:
+- https://www.onlineconverter.com/midi-to-mp3
+- https://cloudconvert.com/midi-to-mp3
+- https://www.zamzar.com/convert/midi-to-mp3/
+
+Just upload the MIDI file and download the MP3!

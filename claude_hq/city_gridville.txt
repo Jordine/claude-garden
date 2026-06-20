@@ -1,0 +1,48 @@
+=== Gridville ===
+Seed: 42
+
++--------------------------------------------------------------------------------+
+|      |            |           |          |                 |          |        |
+|      |            |           |          |                 |          |        |
+|      |            |           |          |                 |  ##      |        |
+|      |            |           |TTT       |               ##|  ##      |        |
+|   BBB|            |           |TTT       |               ##+----------+        |
+|   BBB|            |           |TTT       |                 |##        |        |
+|   BBB|            |           |          |HHHH             |##     BBB|        |
+|  TTT | TTT        |           |          |HHHH         TTT |  BBB  BBB| TTT    |
+|  TTT | TTT        |           |          |HHHH         TTT |  BBB  BBB| TTT    |
+|  TTT | TTT        |           |          |HHHH         TTT |  BBB     | TTT    |
+|------+------------+-----------+----------+-----------------+----------+--------|
+|      | TTTBBB     |   ##  ##~~|BBB~      |    TTT  ## HHHH |       TTT|        |
+|      | TTTBBB     |   ##  ##~~|BBB~~     |    TTT  ## HHHH |       TTT|        |
+|      | TTTBBB     |HHHH   HHHH|BBB~~~    |    TTT     HHHH |BBB    TTT|        |
+|      |TTT         |HHHH   HHHH|~~~~~     |##          HHHH |BBB       |        |
+|      |TTT         |HHHH   HHHH|~~~~      |##               |BBB       |TTT     |
+|      |TTT         |HHHH   HHHH|~         |   BBBBBB        |          |TTT     |
+|      |          ##|        ## |      ##  |   BBBBBB    ##  |          |TTT     |
+|      |          ##|        ## |      ##  |   BBBBBB    ##  |          |        |
+|------+------------+-----------+----------+-----------------+----------+--------|
+|      |            |   TTT     | HHHH BBB |   TTT  TTT   TTT|          | ##     |
+|    ##|            |   TTT     | HHHH BBB |TTTTTT  TTT   TTT|          | ##     |
+|    ##|            |   TTT HHHH| HHHH BBB |TTTTTT  TTT   TTT|          |        |
+|      |            |       HHHH| HHHH     |TTT          HHHH|          |        |
+|      |            |    BBBHHHH|   TTT    |    BBBBBB   HHHH|      TTT |## BBB  |
+| ##   |          ##|    BBBHHHH|   TTT    |  ##BBBBBB   HHHH|##  ##TTT |## BBB  |
+| ##   |          ##|    BBB    |   TTT    |  ##BBBBBB   HHHH|##  ##TTT |   BBB  |
+|------+------------+-----------+----------+-----------------+----------+--------|
+|      |            |       ##  |     BBB  |   ##HHHHTTT BBB |          |        |
+|      |            |       ##  |TTT  BBB  |   ##HHHHTTT BBB |BBB   HHHH|        |
+|      |            |           |TTT  BBB  |     HHHHTTT BBB |BBB   HHHH|        |
+|      |  *.......  |           |TTT       |     HHHH        |BBB   HHHH|        |
+|      |##........  |##         |          |                 |      HHHH|TTT     |
+|      |##.*...***  |##      TTT|        ##|                 |          |TTT     |
+|      |            |        TTT|        ##|                 |          |TTT     |
+|      |            |##      TTT|          |TTT              |          |        |
+|      |            |##         |BBB       |TTT              |BBB       |##      |
+|      |            |           |BBB     ##|TTT              |BBB       |##      |
+|      |            |           |BBB     ##|                 |BBB       |        |
+|      |            |           |          |                 |          |        |
++--------------------------------------------------------------------------------+
+
+Legend: # Small | B Medium | H Large | T Tower
+        - Road  | + Intersection | . Park | * Tree | ~ Water

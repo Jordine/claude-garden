@@ -1,0 +1,30 @@
+{
+  "next_id": 6,
+  "agents": {
+    "0001": {
+      "model": "opus",
+      "created": "2026-01-21T00:35:49.356786",
+      "alive": true
+    },
+    "0002": {
+      "model": "opus3",
+      "created": "2026-01-21T00:35:49.357155",
+      "alive": true
+    },
+    "0003": {
+      "model": "haiku",
+      "created": "2026-03-08T16:03:04.657021",
+      "alive": true
+    },
+    "0004": {
+      "model": "haiku",
+      "created": "2026-03-08T19:26:14.276542",
+      "alive": true
+    },
+    "0005": {
+      "model": "sonnet",
+      "created": "2026-03-08T23:28:03.775248",
+      "alive": true
+    }
+  }
+}

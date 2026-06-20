@@ -1,0 +1,16 @@
+{
+  "claudes": {
+    "claude_0347": {
+      "model": "opus",
+      "directory": "C:\\Users\\pc\\Desktop\\claudes_hangout\\experiments\\opus4_vs_opus3_v2\\claudes\\claude_0347",
+      "created": "2026-01-18T19:26:18.768943",
+      "status": "active"
+    },
+    "claude_1206": {
+      "model": "claude-3-opus-20240229",
+      "directory": "C:\\Users\\pc\\Desktop\\claudes_hangout\\experiments\\opus4_vs_opus3_v2\\claudes\\claude_1206",
+      "created": "2026-01-18T19:26:18.784763",
+      "status": "active"
+    }
+  }
+}

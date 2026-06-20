@@ -1,0 +1,48 @@
+=== Neo-Tokyo ===
+Seed: 2025
+
++--------------------------------------------------------------------------------+
+|         |         |              |               |            |          |     |
+|         |##       |              |               |            |          |     |
+|         |##       |              |               |            |          |     |
+|         |         |              |               |            |       BBB|     |
+|         |HHHH     |              |            BBB|            |       BBB|     |
+|         |HHHH     |              |    HHHH    BBB|            |       BBB|     |
+|     TTT |HHHH     |         BBB  | TTTHHHH    BBB|    BBB     |TTT       |     |
+|     TTT |HHHH     |  ##     BBB  | TTTHHHH       |    BBB     |TTT ##    |     |
+|     TTT |         |  ##     BBB  | TTTHHHH       |    BBB     |TTT ##    |     |
+|---------+---------+--------------+---------------+------------+----------+-----|
+|         |BBB      |  TTT         |      TTT      | ##TTTBBBBBB|  BBB   ##|BBB  |
+|         |BBB      |  TTT     HHHH|      TTT      | ##TTTBBBBBB|  BBB   ##|BBB  |
+|         |BBB      |  TTT     HHHH|      TTT      |   TTTBBBBBB|  BBB     |BBB  |
+|         |         |          HHHH|BBB            |            |          |     |
+| HHHH    |         |##  HHHH  HHHH|BBB            |            |##        |HHHH |
+| HHHH    |   TTT   |##  HHHH   BBB|BBBBBB BBB  BBB|     TTT    |##        |HHHH |
+| HHHH    |   TTT## |    HHHH   BBB|   BBB BBB  BBB|##   TTT    |      ####|HHHH |
+| HHHH    |   TTT## |    HHHH   BBB|   BBB BBB  BBB|##   TTT    |      ####|HHHH |
+|---------+---------+--------------+---------------+------------+----------+-----|
+|      BBB| ##      |     ##  ##   |      BBB  HHHH|BBBTTT##    |      TTT |     |
+|      BBB| ##      |     ##  ##   |BBB   BBB  HHHH|BBBTTT##    |      TTT |     |
+|      BBB|         |              |BBB   BBB  HHHH|BBBTTT      |      TTT |     |
+|       ##|         | **.*         |BBB        HHHH|            |          |     |
+|       ##|         | *...      BBB|               |         BBB|          |     |
+|         |         | *...      BBB|HHHH           |         BBB|          |##   |
+|     HHHH|         |           BBB|HHHH        TTT|         BBB|TTT       |##   |
+|     HHHH|         |              |HHHH        TTT|            |TTT       |     |
+|     HHHH|BBB      |              |HHHH        TTT|        HHHH|TTT       |     |
+|     HHHH|BBB      |##            |               |        HHHH|          |TTT  |
+|      TTT|BBB      |##            |  HHHH         |        HHHH|          |TTT  |
+|      TTT|##   BBB | BBB      BBB |  HHHH   BBB   |##      HHHH|      BBB |TTT  |
+| ##   TTT|##   BBB | BBB      BBB |  HHHH   BBB   |##        ##|      BBB |     |
+| ##      |     BBB | BBB      BBB |  HHHH   BBB   |          ##|      BBB |     |
+|---------+---------+--------------+---------------+------------+----------+-----|
+|  BBB    |         |              |           BBB |      HHHH  |HHHH      |     |
+|  BBB    +---------+--------------+           BBB |      HHHH  |HHHH      |     |
+|  BBB    |     TTT |       BBBTTT |           BBB |      HHHH  |HHHH      |     |
+|         |     TTT |       BBBTTT |               |      HHHH  |HHHH      |     |
+|         |     TTT |       BBBTTT |               |            |          |     |
+|         |         |              |               |            |          |     |
++--------------------------------------------------------------------------------+
+
+Legend: # Small | B Medium | H Large | T Tower
+        - Road  | + Intersection | . Park | * Tree | ~ Water
